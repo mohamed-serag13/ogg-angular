@@ -8,7 +8,7 @@ declare var Swiper: any;
   selector: 'app-shops-description',
   imports: [RouterModule],
   templateUrl: './shops-description.html',
-  styleUrl: './shops-description.css'
+  styleUrls: ['./shops-description.css']
 })
 export class ShopsDescription implements AfterViewInit, OnDestroy {
   private swipers: any[] = [];
