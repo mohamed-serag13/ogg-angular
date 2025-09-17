@@ -1,0 +1,68 @@
+<!-- <p>verification-code works!</p> -->
+
+
+<div class="main-devolum-content">
+    <!-- Hero Section -->
+    <div class="page-login">
+        <section class="relative flex items-center bg-section h-52">
+            <div class="container relative z-10 px-5 xl:px-0">
+                <div class="grid grid-cols-2 items-center">
+                    <h1 class=" text-lg md:text-2xl font-bold w-fit text-color">إدخال رمز التحقق</h1>
+                    <div class="breadcrumb text-end flex justify-end items-center gap-3">
+                        <a routerLink="/" class="main-link text-color">الرئيسية</a>
+                        <i class="fa-solid fa-arrow-left text-color"></i>
+                        <p class="about-link text-primary text-sm lg:text-base">إدخال رمز التحقق</p>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute w-full bottom-0 left-0">
+                <div class="building-footer absolute right-0 bottom-0">
+                    <img src="assets/imgs/building-section.png" alt="مباني السيكشن">
+                </div>
+            </div>
+        </section>
+        <!-- Background Image -->
+        <div class="absolute inset-0 top-[400px] w-full h-full flex items-center justify-center ">
+            <img src="assets/imgs/bg-login.png" alt="خلفية تسجيل الدخول" class="w-full h-full object-contain">
+        </div>
+
+        <div class="container flex items-center justify-center relative z-10 my-16 px-5 xl:px-0">
+            <!-- Contact Form -->
+            <div class="login-form bg-white relative z-10 w-full md:max-w-xl">
+                <div class="login-logo my-10 flex flex-col items-center">
+                    <div class="center-img-logo mb-3">
+                        <img src="assets/imgs/oog-logo.png" alt="شعار الموقع" class="w-28" />
+                    </div>
+                    <div class="title-login text-center">
+                        <p class="text-2xl text-color font-bold mb-2"> إدخال رمز التحقق</p>
+                        <p class="text-subtitle">أدخل الرمز المرسل إلى بريدك الإلكتروني لإتمام عملية التحقق</p>
+                    </div>
+                </div>
+                <form action="#" method="POST" class="space-y-4">
+                    <!-- Verification Code Inputs -->
+                    <div class="verification-inputs flex justify-center gap-3 w-full my-8">
+                        <input type="text" maxlength="1" id="code1" name="code1" required
+                            class="verification-input border-color outline-none rounded-lg p-3 bg-section w-14 h-14 text-center text-xl font-bold"
+                            oninput="moveToNext(this, 'code2')" onkeydown="moveToPrev(event, this, null)" />
+                        <input type="text" maxlength="1" id="code2" name="code2" required
+                            class="verification-input border-color outline-none rounded-lg p-3 bg-section w-14 h-14 text-center text-xl font-bold"
+                            oninput="moveToNext(this, 'code3')" onkeydown="moveToPrev(event, this, 'code1')" />
+                        <input type="text" maxlength="1" id="code3" name="code3" required
+                            class="verification-input border-color outline-none rounded-lg p-3 bg-section w-14 h-14 text-center text-xl font-bold"
+                            oninput="moveToNext(this, 'code4')" onkeydown="moveToPrev(event, this, 'code2')" />
+                        <input type="text" maxlength="1" id="code4" name="code4" required
+                            class="verification-input border-color outline-none rounded-lg p-3 bg-section w-14 h-14 text-center text-xl font-bold"
+                            oninput="moveToNext(this, 'code5')" onkeydown="moveToPrev(event, this, 'code3')" />
+                        <input type="text" maxlength="1" id="code5" name="code5" required
+                            class="verification-input border-color outline-none rounded-lg p-3 bg-section w-14 h-14 text-center text-xl font-bold"
+                            oninput="moveToNext(this, null)" onkeydown="moveToPrev(event, this, 'code4')" />
+                    </div>
+                    <p class="text-subtitle text-center">تنتهي صلاحية الرمز في: <span id="timer"
+                            class="text-primary">04:10</span></p>
+                    <!-- Button Contact Us -->
+                    <a routerLink="/tabels" class="login-btn font-semibold text-xs xl:text-sm duration-300 my-6">تحقق</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

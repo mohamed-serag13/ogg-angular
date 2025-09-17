@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" scroll="smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Swiper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Tailwind CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4/dist/tailwind.min.css" />
+    <!-- Fancybox JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+    <!--Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- AOS Animeation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="imgs/oog-logo.png" />
+    <title>October Gardens Guide</title>
+</head>
+
+<body>
+    <div class="main-devolum-content">
+        <!-- Hero Section -->
+        <div class="about-section ">
+            <!-- Navigation Bar -->
+            <nav class="navbar py-5">
+                <div class="nav-container container flex justify-between items-center px-5 xl:px-0">
+                    <div class="nav-logo flex items-center">
+                        <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-16 xl:w-28 lg:ml-6 xl:ml-12">
+
+                        <ul class="nav-links  hidden lg:flex text-xs lg:text-sm xl:text-base gap-6 font-medium ">
+                            <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                            <li><a href="about-city.html" class="nav-link">عن المدينة</a></li>
+                            <li><a href="real-state.html" class="nav-link">العقارات</a></li>
+                            <li><a href="shops.html" class="nav-link">المحلات</a></li>
+                            <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                            <li><a href="companies.html" class="nav-link">الشركات</a></li>
+                            <li><a href="articles.html" class="nav-link">المقالات</a></li>
+                            <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-toggle flex lg:hidden items-center space-x-4" id="menu-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-align-justify-icon lucide-align-justify">
+                            <path d="M3 12h18" />
+                            <path d="M3 18h18" />
+                            <path d="M3 6h18" />
+                        </svg>
+                    </div>
+
+                    <div class="nav-actions hidden lg:flex items-center gap-3">
+                        <div class="language-selector-mobile">
+                            <div class="language-trigger-mobile" id="navbar-lang-trigger">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="navbar-selected-flag">
+                                <span id="navbar-selected-lang">العربية</span>
+                                <i class="fas fa-chevron-down arrow" id="navbar-arrow"></i>
+                            </div>
+                            <div class="language-dropdown-mobile" id="navbar-lang-dropdown">
+                                <div class="language-option-mobile active" data-lang="ar">
+                                    <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                    <span>العربية</span>
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="language-option-mobile" data-lang="en">
+                                    <img src="imgs/En-flag.png" alt="English" class="flag">
+                                    <span>English</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Login Button -->
+                        <a href="login.html" class="login-btn font-bold text-xs xl:text-sm duration-300">سجل الان</a>
+                    </div>
+                </div>
+            </nav>
+            <section class="relative flex items-center bg-section h-52">
+                <div class="container relative z-10 px-5 xl:px-0">
+                    <div class="">
+                        <h1 class=" text-lg md:text-2xl font-bold w-fit text-color">الشروط والأحكام</h1>
+                    </div>
+                </div>
+                <div class="absolute w-full bottom-0 left-0">
+                    <div class="building-footer absolute right-0 bottom-0">
+                        <img src="imgs/building-section.png" alt="مباني السيكشن">
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="container my-12 pt-30 px-5 xl:px-0">
+            <div class="border-color rounded-xl  p-8 lg:p-12">
+                <div class="mt-[-120px] mb-12 lg:mb-0">
+                    <div class=" logo bg-white border-color p-12 w-fit rounded-full">
+                        <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-38 h-38">
+                    </div>
+                </div>
+                <div class="privacy-content space-y-8">
+                    <!-- Header -->
+                    <div class="text-center mb-24 mt-12 xl:mt-[-35px] flex flex-col items-center">
+                        <h1 class="text-2xl lg:text-4xl font-bold text-color mb-4">الشروط والأحكام
+                        </h1>
+                    </div>
+
+                    <!-- المقدمة -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">المقدمة</h2>
+                        <p class="text-subtitle mb-2">مرحبًا بكم في موقع "حدائق أكتوبر"، باستخدامك لهذا الموقع فأنت
+                            توافق على
+                            الالتزام بالشروط
+                            والأحكام الموضحة أدناه. يرجى قراءة هذه الشروط بعناية قبل استخدام الموقع أو أي من خدماته. إذا
+                            كنت لا توافق على أي جزء من هذه الشروط، يرجى التوقف عن استخدام الموقع فورًا.</p>
+                    </div>
+
+                    <!-- المعلومات التي نجمعها -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">1. التعريفات</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>الموقع: يشير إلى موقع "حدائق أكتوبر" وجميع الصفحات الفرعية التابعة له.</span>
+                        </li>
+                        <li class="text-subtitle mb-2">
+                            <span>المستخدم: أي شخص يقوم بالدخول أو التصفح أو التسجيل في الموقع.</span>
+                        </li>
+                        <li class="text-subtitle mb-2">
+                            <span>المحتوى: جميع النصوص، الصور، البيانات، الإعلانات، والمقالات الموجودة على
+                                الموقع.</span>
+                        </li>
+                        <li class="text-subtitle">
+                            <span>مزود الخدمة: أي شخص أو جهة تقدم خدمة أو منتج عبر الموقع</span>
+                        </li>
+                    </div>
+
+                    <!-- الحسابات والتسجيل -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">3. الحسابات والتسجيل</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>قد يتطلب الوصول إلى بعض الخدمات تسجيل حساب شخصي.</span>
+                        </li>
+                        <li class="text-subtitle mb-2">
+                            <span>يجب على المستخدم تقديم بيانات صحيحة ودقيقة عند التسجيل.</span>
+                        </li>
+                        <li class="text-subtitle mb-2">
+                            <span>يلتزم المستخدم بالحفاظ على سرية بيانات الدخول وعدم مشاركتها مع أي طرف آخر.</span>
+                        </li>
+                        <li class="text-subtitle">
+                            <span>يحق للموقع تعليق أو إلغاء أي حساب في حال مخالفة الشروط.</span>
+                        </li>
+                    </div>
+
+                    <!-- نشر المحتوى -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">4. نشر المحتوى</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>عند قيام المستخدم بنشر إعلان، مقال، أو أي محتوى، فإنه يمنح الموقع حق استخدامه
+                                وعرضه.</span>
+                        </li>
+                        <li class="text-subtitle mb-2">
+                            <span>يلتزم المستخدم بعدم نشر أي محتوى ينتهك حقوق الملكية الفكرية أو يحتوي على معلومات
+                                مضللة.</span>
+                        </li>
+                        <li class="text-subtitle">
+                            <span>يتحمل المستخدم المسؤولية الكاملة عن أي محتوى يقوم بنشره.</span>
+                        </li>
+                    </div>
+
+                    <!-- حقوق الملكية الفكرية -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">5. حقوق الملكية الفكرية</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>جميع المحتويات والعلامات التجارية والشعارات الموجودة في الموقع مملوكة لموقع "حدائق
+                                أكتوبر" أو للجهات المالكة لها. </span>
+                        </li>
+                        <li class="text-subtitle">
+                            <span>يمنع نسخ أو إعادة نشر أي محتوى بدون إذن كتابي مسبق.</span>
+                        </li>
+                    </div>
+
+                    <!-- الإعلانات والخدمات -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">6. الإعلانات والخدمات</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>الموقع مجرد منصة عرض، ولا يتحمل مسؤولية مباشرة عن أي تعاملات تتم بين المستخدم ومزود
+                                الخدمة.</span>
+                        </li>
+                        <li class="text-subtitle">
+                            <span>يتحمل المستخدم مسؤولية التحقق من مصداقية الإعلانات أو الخدمات قبل التعامل.</span>
+                        </li>
+                    </div>
+
+                    <!-- حدود المسؤولية -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">7. حدود المسؤولية</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>لا يضمن الموقع خلو المحتوى من الأخطاء أو الانقطاعات المؤقتة.</span>
+                        </li>
+                        <li class="text-subtitle">
+                            <span>لا يضمن الموقع خلو المحتوى من الأخطاء أو الانقطاعات المؤقتة.</span>
+                        </li>
+                    </div>
+
+                    <!-- التعديلات على الشروط -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">8. التعديلات على الشروط</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>يحق للموقع تعديل هذه الشروط في أي وقت دون إشعار مسبق.</span>
+                        </li>
+                        <li class="text-subtitle mb-2">
+                            <span>استمرار استخدامك للموقع بعد تعديل الشروط يعني موافقتك على النسخة المعدلة.</span>
+                        </li>
+                    </div>
+
+                    <!-- القوانين المطبقة -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">9. القوانين المطبقة</h2>
+                        <li class="text-subtitle mb-2">
+                            <span>تخضع هذه الشروط وتفسر وفقًا لقوانين جمهورية مصر العربية.</span>
+                        </li>
+                        <li class="text-subtitle">
+                            <span>في حالة وجود أي نزاع، تكون المحاكم المصرية هي المختصة بالنظر فيه.</span>
+                        </li>
+                    </div>
+
+                    <!-- تواصل معنا -->
+                    <!-- تغييرات السياسة -->
+                    <div class="section">
+                        <h2 class="text-xl font-bold text-color mb-6">التواصل معنا:</h2>
+                        <p class="text-subtitle">إذا كان لديك أي استفسار بخصوص هذه الشروط، يمكنك التواصل معنا عبر صفحة
+                            [تواصل معنا] أو البريد الإلكتروني:</p>
+                        <div class="email mt-2">
+                            <a href="mailto:info@hadaeqoctober.com"
+                                class="text-sm text-primary">info@hadaeqoctober.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Start Footer -->
+    <footer class="relative overflow-hidden">
+        <div class="newsletter py-12 bg-linear">
+            <div class="container grid grid-cols-1 md:grid-cols-2 items-center px-5 lg:px-0">
+                <p class="text-white font-bold text-2xl lg:text-3xl">اشترك في النشرة البريديه</p>
+                <div class="email-form relative mt-8 md:mt-0">
+                    <div class="email-input rounded-lg bg-white py-5 px-3">
+                        <input type="email" required aria-describedby="email-input" name="email"
+                            placeholder="إدخال البريد الإلكتروني" id="email-input"
+                            class="text-gray-800 w-fit text-sm md:text-base outline-none p-3" />
+                    </div>
+                    <div class="absolute bottom-4 left-3 w-fit h-fit flex justify-center">
+                        <a href="#"
+                            class="w-fit bg-primary duration-300 text-white px-8 py-4 rounded-lg font-medium hover:bg-opacity-90 transition-all">
+                            <span id="send-to"> اشتراك </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute w-full bottom-0 left-0">
+            <div class="building-footer absolute left-0 bottom-0">
+                <img src=" imgs/footer-buildings.png" alt="مباني الفوتر">
+            </div>
+        </div>
+        <div class="container mt-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10 px-5 md:px-0">
+                <div class="footer-logo max-w-2xs">
+                    <div class="footer-text-logo space-y-4">
+                        <img src="imgs/oog-logo.png" alt="لوجو أكتوبر جاردنز">
+                        <p class="text-border">دليلك الشامل لكل ما تحتاجه داخل مدينة حدائق أكتوبر.</p>
+                    </div>
+                    <div class="social-icons flex items-center gap-4 mt-6">
+                        <a href="https://wa.me/01097578953" class="icon duration-300" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://facebook.com/yourpage" class="icon duration-300" target="_blank">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                        <a href="https://instagram.com/yourpage" class="icon duration-300" target="_blank">
+                            <i class="fa-brands fa-square-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com/yourpage" class="icon duration-300" target="_blank">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links space-y-8">
+                    <p class=" font-bold text-2xl">روابط سريعة</p>
+                    <ul class="links flex gap-12">
+                        <div class="weblinks space-y-4">
+                            <li><a href="about-city.html" class="footer-link">عن المدينة</a></li>
+                            <li><a href="real-state.html" class="footer-link">العقارات</a></li>
+                            <li><a href="shops.html" class="footer-link">المحلات</a></li>
+                            <li><a href="services.html" class="footer-link">الخدمات</a></li>
+                            <li><a href="companies.html" class="footer-link">الشركات</a></li>
+                            <li><a href="articles.html" class="footer-link">المقالات</a></li>
+                        </div>
+                        <div class="system-links space-y-4">
+                            <li><a href="privacy-policy.html" class="footer-link">سياسة الخصوصية</a></li>
+                            <li><a href="terms-and-conditions.html" class="footer-link">الشروط والأحكام</a></li>
+                        </div>
+                    </ul>
+                </div>
+                <div class="footer-location md:col-span-2 lg:col-span-1">
+                    <div class=" map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.793611748522!2d31.04443110567799!3d29.930583719731825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145854716a316c0f%3A0xaa429dc9eef040ae!2z2K3Yr9in2KbZgiDYo9mD2KrZiNio2LHYjCDZhdit2KfZgdi42Kkg2KfZhNis2YrYstip!5e0!3m2!1sar!2seg!4v1755519534351!5m2!1sar!2seg"
+                            width="100%" height="250" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="contact-us flex flex-wrap items-center gap-4 mt-6">
+                        <div class="email">
+                            <i class="fa-regular fa-envelope-open"></i>
+                            <a href="mailto:info@octobergardens.com"
+                                class="text-xs md:text-sm">info@octobergardens.com</a>
+                        </div>
+                        <div class="phone">
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:+201001234567" class="text-xs md:text-sm">+20 100 123 4567</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-color mt-16 relative"></div>
+        <div class="container mt-8">
+            <div class="grid grid-cols-1 md:grid-cols-3  gap-8 relative z-10 px-5 md:px-0">
+                <ul class="links ">
+                    <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على فيسبوك</a></li>
+                </ul>
+                <ul class="links ">
+                    <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على ويكيبيديا</a></li>
+                </ul>
+                <ul class="links ">
+                    <li><a href="#" class="footer-link ">صفحة حدائق أكتوبر على موقع هيئة المجتمعات
+                            العمرانية</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-color  mt-6 relative"></div>
+        <div class="container my-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 px-5 md:px-0">
+                <ul class="links ">
+                    <li>جميع الحقوق
+                        محفوظة - 2025<a href="#" class="text-primary">October Gardens Guide</a>
+                    </li>
+                </ul>
+                <ul class="links ">
+                    <li><a>تم التطوير بواسطة <a href="https://devolum.com/" target="_blank">ديفوليوم</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <!-- Mobile Menu -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="flex items-center justify-between">
+                <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-12">
+                <button class="sidebar-close" id="sidebar-close">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m18 6-12 12" />
+                        <path d="m6 6 12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="sidebar-content">
+            <nav class="sidebar-nav">
+                <ul class="sidebar-links">
+                    <li><a href="index.html" class="sidebar-link">الرئيسية</a></li>
+                    <li><a href="about-city.html" class="sidebar-link">عن المدينة</a></li>
+                    <li><a href="real-state.html" class="sidebar-link">العقارات</a></li>
+                    <li><a href="shops.html" class="sidebar-link">المحلات</a></li>
+                    <li><a href="services.html" class="sidebar-link">الخدمات</a></li>
+                    <li><a href="companies.html" class="sidebar-link">الشركات</a></li>
+                    <li><a href="articles.html" class="sidebar-link">المقالات</a></li>
+                    <li><a href="contact.html" class="sidebar-link">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-actions">
+                <div class="language-selector-mobile">
+                    <span class="language-title">اللغة</span>
+                    <div class="language-trigger-mobile" id="lang-trigger">
+                        <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="selected-flag">
+                        <span id="selected-lang">العربية</span>
+                        <i class="fas fa-chevron-down arrow" id="arrow"></i>
+                    </div>
+                    <div class="language-dropdown-mobile" id="lang-dropdown">
+                        <div class="language-option-mobile active" data-lang="ar">
+                            <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                            <span>العربية</span>
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="language-option-mobile" data-lang="en">
+                            <img src="imgs/En-flag.png" alt="English" class="flag">
+                            <span>English</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="w-full px-5">
+                <a href="login.html" class="sidebar-login-btn duration-300">تسجيل الدخول</a>
+            </button>
+        </div>
+    </div>
+    <!-- End Mobile Menu -->
+    </div>
+
+    <!-- SCRIPTS -->
+    <!-- Tailwind Js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Fancybox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Js -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!-- <p>forget-pass works!</p> -->
+
+
+<div class="main-devolum-content">
+    <!-- Hero Section -->
+    <div class="page-login">
+        <section class="relative flex items-center bg-section h-52">
+            <div class="container relative z-10 px-5 xl:px-0">
+                <div class="grid grid-cols-2 items-center">
+                    <h1 class=" text-lg md:text-2xl font-bold w-fit text-color">نسيت كلمة المرور</h1>
+                    <div class="breadcrumb text-end flex justify-end items-center gap-3">
+                        <a routerLink="/" class="main-link text-color">الرئيسية</a>
+                        <i class="fa-solid fa-arrow-left text-color"></i>
+                        <p class="about-link text-primary text-sm lg:text-base">نسيت كلمة المرور</p>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute w-full bottom-0 left-0">
+                <div class="building-footer absolute right-0 bottom-0">
+                    <img src="assets/imgs/building-section.png" alt="مباني السيكشن">
+                </div>
+            </div>
+        </section>
+        <!-- Background Image -->
+        <div class="absolute inset-0 top-[400px] w-full h-full flex items-center justify-center ">
+            <img src="assets/imgs/bg-login.png" alt="خلفية تسجيل الدخول" class="w-full h-full object-contain">
+        </div>
+
+        <div class="container flex items-center justify-center relative z-10 my-16 px-5 xl:px-0">
+            <!-- Contact Form -->
+            <div class="login-form bg-white relative z-10 w-full md:max-w-xl">
+                <div class="login-logo my-10 flex flex-col items-center">
+                    <div class="center-img-logo mb-3">
+                        <img src="assets/imgs/oog-logo.png" alt="شعار الموقع" class="w-28" />
+                    </div>
+                    <div class="title-login text-center">
+                        <p class="text-2xl text-color font-bold mb-2"> نسيت كلمة المرور؟</p>
+                        <p class="text-subtitle"> أدخل بريدك الإلكتروني وسنساعدك على إنشاء كلمة مرور جديدة.</p>
+                    </div>
+                </div>
+                <form action="#" method="POST" class="space-y-4">
+                    <!-- Email -->
+                    <div class="placeholder-color w-full">
+                        <p for="email" class="text-color text-sm font-medium mb-2">البريد الإلكتروني</p>
+                        <input type="email" id="email" name="email" required placeholder="بريدك الإلكتروني"
+                            class="mt-1 border-color outline-none rounded-lg p-3 bg-section w-full" />
+                    </div>
+
+                    <!-- Button Contact Us -->
+                    <a routerLink="/reset-password"
+                        class="login-btn font-semibold text-xs xl:text-sm duration-300 my-6">إعادة
+                        تعيين</a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</div>

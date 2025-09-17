@@ -1,0 +1,110 @@
+<nav class="navbar py-5">
+    <div class="nav-container container flex justify-between items-center px-5 xl:px-0">
+        <div class="nav-logo flex items-center">
+            <a routerLink="/">
+                <img src="assets/imgs/oog-logo.png" alt="October Gardens Guide" class="w-16 xl:w-28 lg:ml-6 xl:ml-12">
+            </a>
+            <ul class="nav-links  hidden lg:flex text-xs lg:text-sm xl:text-base gap-6 font-medium ">
+                <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}"
+                        class="nav-link">الرئيسية</a></li>
+                <li><a routerLink="/about" routerLinkActive="active" class="nav-link">عن المدينة</a></li>
+                <li><a routerLink="/real-state" routerLinkActive="active" class="nav-link">العقارات</a></li>
+                <li><a routerLink="/shops" routerLinkActive="active" class="nav-link">المحلات</a></li>
+                <li><a routerLink="/services" routerLinkActive="active" class="nav-link">الخدمات</a></li>
+                <li><a routerLink="/campaines-single" routerLinkActive="active" class="nav-link">الشركات</a></li>
+                <li><a routerLink="/single-article" routerLinkActive="active" class="nav-link">المقالات</a></li>
+                <li><a routerLink="/contact" routerLinkActive="active" class="nav-link">تواصل معنا</a></li>
+            </ul>
+        </div>
+
+        <div class="menu-toggle flex lg:hidden items-center space-x-4" id="menu-toggle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-align-justify-icon lucide-align-justify">
+                <path d="M3 12h18" />
+                <path d="M3 18h18" />
+                <path d="M3 6h18" />
+            </svg>
+        </div>
+
+        <div class="nav-actions hidden lg:flex items-center gap-3">
+            <div class="language-selector-mobile">
+                <div class="language-trigger-mobile" id="navbar-lang-trigger">
+                    <img src="assets/imgs/EG-flag.png" alt="Arabic" class="flag" id="navbar-selected-flag">
+                    <span id="navbar-selected-lang">العربية</span>
+                    <i class="fas fa-chevron-down arrow" id="navbar-arrow"></i>
+                </div>
+                <div class="language-dropdown-mobile" id="navbar-lang-dropdown">
+                    <div class="language-option-mobile active" data-lang="ar">
+                        <img src="assets/imgs/EG-flag.png" alt="Arabic" class="flag">
+                        <span>العربية</span>
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="language-option-mobile" data-lang="en">
+                        <img src="assets/imgs/En-flag.png" alt="English" class="flag">
+                        <span>English</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Login Button -->
+            <a routerLink="/login" class="login-btn font-bold text-xs xl:text-sm duration-300">سجل الان</a>
+        </div>
+    </div>
+</nav>
+
+<div class="sidebar-overlay " id="sidebar-overlay"></div>
+<div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <div class="flex items-center justify-between">
+            <img loading="lazy" src="assets/imgs/ogg logo colored.svg" alt="October Gardens Guide" class="w-12">
+            <button class="sidebar-close" id="sidebar-close">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m18 6-12 12" />
+                    <path d="m6 6 12 12" />
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="sidebar-content">
+        <nav class="sidebar-nav">
+            <ul class="sidebar-links">
+                <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}"
+                        class="sidebar-link">الرئيسية</a></li>
+                <li><a routerLink="/about" routerLinkActive="active" class="sidebar-link">عن المدينة</a></li>
+                <li><a routerLink="/real-state" routerLinkActive="active" class="sidebar-link">العقارات</a></li>
+                <li><a routerLink="/shops" routerLinkActive="active" class="sidebar-link">المحلات</a></li>
+                <li><a routerLink="/services" routerLinkActive="active" class="sidebar-link">الخدمات</a></li>
+                <li><a routerLink="/campaines-single" routerLinkActive="active" class="sidebar-link">الشركات</a></li>
+                <li><a routerLink="/single-article" routerLinkActive="active" class="sidebar-link">المقالات</a></li>
+                <li><a routerLink="/contact" routerLinkActive="active" class="sidebar-link">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-actions">
+            <div class="language-selector-mobile">
+                <span class="language-title">اللغة</span>
+                <div class="language-trigger-mobile" id="lang-trigger">
+                    <img loading="lazy" src="assets/imgs/EG-flag.png" alt="Arabic" class="flag" id="selected-flag">
+                    <span id="selected-lang">العربية</span>
+                    <i class="fas fa-chevron-down arrow" id="arrow"></i>
+                </div>
+                <div class="language-dropdown-mobile" id="lang-dropdown">
+                    <div class="language-option-mobile active" data-lang="ar">
+                        <img loading="lazy" src="assets/imgs/EG-flag.svg" alt="Arabic" class="flag">
+                        <span>العربية</span>
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="language-option-mobile" data-lang="en">
+                        <img loading="lazy" src="assets/imgs/En-flag.svg" alt="English" class="flag">
+                        <span>English</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="w-full px-5">
+            <a routerLink="/login" class="sidebar-login-btn font-bold text-xs xl:text-sm duration-300">سجل
+                الان</a>
+        </button>
+    </div>
+</div>

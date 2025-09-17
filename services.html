@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" scroll="smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Swiper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Tailwind CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4/dist/tailwind.min.css" />
+    <!-- Fancybox JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+    <!--Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- AOS Animeation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="imgs/oog-logo.png" />
+    <title>October Gardens Guide</title>
+</head>
+
+<body>
+    <div class="main-devolum-content">
+        <!-- Hero Section -->
+        <div class="about-section ">
+            <!-- Navigation Bar -->
+            <nav class="navbar py-5">
+                <div class="nav-container container flex justify-between items-center px-5 xl:px-0">
+                    <div class="nav-logo flex items-center">
+                        <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-16 xl:w-28 lg:ml-6 xl:ml-12">
+
+                        <ul class="nav-links  hidden lg:flex text-xs lg:text-sm xl:text-base gap-6 font-medium ">
+                            <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                            <li><a href="about-city.html" class="nav-link">عن المدينة</a></li>
+                            <li><a href="real-state.html" class="nav-link">العقارات</a></li>
+                            <li><a href="shops.html" class="nav-link">المحلات</a></li>
+                            <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                            <li><a href="companies.html" class="nav-link">الشركات</a></li>
+                            <li><a href="articles.html" class="nav-link">المقالات</a></li>
+                            <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-toggle flex lg:hidden items-center space-x-4" id="menu-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-align-justify-icon lucide-align-justify">
+                            <path d="M3 12h18" />
+                            <path d="M3 18h18" />
+                            <path d="M3 6h18" />
+                        </svg>
+                    </div>
+
+                    <div class="nav-actions hidden lg:flex items-center gap-3">
+                        <div class="language-selector-mobile">
+                            <div class="language-trigger-mobile" id="navbar-lang-trigger">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="navbar-selected-flag">
+                                <span id="navbar-selected-lang">العربية</span>
+                                <i class="fas fa-chevron-down arrow" id="navbar-arrow"></i>
+                            </div>
+                            <div class="language-dropdown-mobile" id="navbar-lang-dropdown">
+                                <div class="language-option-mobile active" data-lang="ar">
+                                    <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                    <span>العربية</span>
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="language-option-mobile" data-lang="en">
+                                    <img src="imgs/En-flag.png" alt="English" class="flag">
+                                    <span>English</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Login Button -->
+                        <a href="login.html" class="login-btn font-bold text-xs xl:text-sm duration-300">سجل الان</a>
+                    </div>
+                </div>
+            </nav>
+            <section class="relative flex items-center bg-section h-52">
+                <div class="container relative z-10 px-5 xl:px-0">
+                    <div class="grid grid-cols-2 items-center">
+                        <h1 class=" text-lg md:text-2xl font-bold w-fit text-color" data-aos="fade-down">الخدمات</h1>
+                        <div class="breadcrumb text-end flex justify-end items-center gap-3" data-aos="fade-up">
+                            <a href="index.html" class="main-link text-color">الرئيسية</a>
+                            <i class="fa-solid fa-arrow-left text-color"></i>
+                            <p class="about-link text-primary text-sm lg:text-base">الخدمات</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute w-full bottom-0 left-0">
+                    <div class="building-footer absolute right-0 bottom-0">
+                        <img src="imgs/building-section.png" alt="مباني السيكشن">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="container px-5 xl:px-0 my-16" data-aos="fade-up">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-12">
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="amenity-card relative bg-section rounded-xl ">
+                    <!-- Triangle Background -->
+                    <div class="absolute top-[-8px] left-20"
+                        style=" border-right: 10px solid transparent; border-bottom: 10px solid var(--icon-service-color);">
+                    </div>
+                    <!-- Green Medical Icon -->
+                    <div
+                        class="absolute top-[-8px] left-4 w-16 h-16 bg-primary rounded-b-4xl flex items-center justify-center z-10">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M27 12V14H28V18C28 18.7956 27.6839 19.5587 27.1213 20.1213C26.5587 20.6839 25.7957 21 25 21C24.2044 21 23.4413 20.6839 22.8787 20.1213C22.3161 19.5587 22 18.7956 22 18V14H23V12H20V18C20.0019 19.152 20.4007 20.2681 21.1293 21.1605C21.8578 22.0528 22.8717 22.6668 24 22.899V24C24 25.0609 23.5786 26.0783 22.8284 26.8284C22.0783 27.5786 21.0609 28 20 28C18.9391 28 17.9217 27.5786 17.1716 26.8284C16.4214 26.0783 16 25.0609 16 24V21.816C16.6672 21.5801 17.2296 21.1159 17.5876 20.5055C17.9457 19.8951 18.0765 19.1778 17.9568 18.4803C17.8371 17.7828 17.4747 17.15 16.9337 16.6939C16.3926 16.2378 15.7077 15.9876 15 15.9876C14.2923 15.9876 13.6074 16.2378 13.0663 16.6939C12.5253 17.15 12.1629 17.7828 12.0432 18.4803C11.9235 19.1778 12.0543 19.8951 12.4124 20.5055C12.7705 21.1159 13.3328 21.5801 14 21.816V24C14 25.5913 14.6321 27.1174 15.7574 28.2426C16.8826 29.3679 18.4087 30 20 30C21.5913 30 23.1174 29.3679 24.2426 28.2426C25.3679 27.1174 26 25.5913 26 24V22.899C27.1283 22.6668 28.1422 22.0528 28.8708 21.1605C29.5993 20.2681 29.9981 19.152 30 18V12H27ZM15 18C15.1978 18 15.3911 18.0586 15.5556 18.1685C15.72 18.2784 15.8482 18.4346 15.9239 18.6173C15.9996 18.8 16.0194 19.0011 15.9808 19.1951C15.9422 19.3891 15.847 19.5673 15.7071 19.7071C15.5673 19.847 15.3891 19.9422 15.1951 19.9808C15.0011 20.0194 14.8 19.9996 14.6173 19.9239C14.4346 19.8482 14.2784 19.72 14.1685 19.5556C14.0587 19.3911 14 19.1978 14 19C14 18.7348 14.1054 18.4804 14.2929 18.2929C14.4804 18.1054 14.7348 18 15 18Z"
+                                fill="white" />
+                            <path
+                                d="M26 4H22V2H20V4H12V2H10V4H6C5.46957 4 4.96086 4.21071 4.58579 4.58579C4.21071 4.96086 4 5.46957 4 6V26C4 26.5304 4.21071 27.0391 4.58579 27.4142C4.96086 27.7893 5.46957 28 6 28H10V26H6V6H10V8H12V6H20V8H22V6H26V10H28V6C28 5.46957 27.7893 4.96086 27.4142 4.58579C27.0391 4.21071 26.5304 4 26 4Z"
+                                fill="white" />
+                        </svg>
+
+                    </div>
+                    <div class="amenity-text px-6 pb-8 pt-16">
+                        <h3 class="text-color text-lg font-bold  mb-3">الخدمات الطبية</h3>
+                        <p class="text-subtitle text-sm  leading-relaxed">مستشفيات وعيادات ومديكليات
+                            متوثقة لخدمتك وقت الحاجة</p>
+                        <div class="mt-4 ">
+                            <a href="services-categories.html"
+                                class="text-primary font-medium flex items-center gap-2 duration-300">
+                                <p>عرض الكل</p>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Start Footer -->
+        <footer class="relative overflow-hidden">
+            <div class="newsletter py-12 bg-linear">
+                <div class="container grid grid-cols-1 md:grid-cols-2 items-center px-5 lg:px-0">
+                    <p class="text-white font-bold text-2xl lg:text-3xl">اشترك في النشرة البريديه</p>
+                    <div class="email-form relative mt-8 md:mt-0">
+                        <div class="email-input rounded-lg bg-white py-5 px-3">
+                            <input type="email" required aria-describedby="email-input" name="email"
+                                placeholder="إدخال البريد الإلكتروني" id="email-input"
+                                class="text-gray-800 w-fit text-sm md:text-base outline-none p-3" />
+                        </div>
+                        <div class="absolute bottom-4 left-3 w-fit h-fit flex justify-center">
+                            <a href="#"
+                                class="w-fit bg-primary duration-300 text-white px-8 py-4 rounded-lg font-medium hover:bg-opacity-90 transition-all">
+                                <span id="send-to"> اشتراك </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute w-full bottom-0 left-0">
+                <div class="building-footer absolute left-0 bottom-0">
+                    <img src=" imgs/footer-buildings.png" alt="مباني الفوتر">
+                </div>
+            </div>
+            <div class="container mt-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10 px-5 md:px-0">
+                    <div class="footer-logo max-w-2xs">
+                        <div class="footer-text-logo space-y-4">
+                            <img src="imgs/oog-logo.png" alt="لوجو أكتوبر جاردنز">
+                            <p class="text-border">دليلك الشامل لكل ما تحتاجه داخل مدينة حدائق أكتوبر.</p>
+                        </div>
+                        <div class="social-icons flex items-center gap-4 mt-6">
+                            <a href="https://wa.me/01097578953" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                            <a href="https://facebook.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                            <a href="https://instagram.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-square-instagram"></i>
+                            </a>
+                            <a href="https://twitter.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-links space-y-8">
+                        <p class=" font-bold text-2xl">روابط سريعة</p>
+                        <ul class="links flex gap-12">
+                            <div class="weblinks space-y-4">
+                                <li><a href="about-city.html" class="footer-link">عن المدينة</a></li>
+                                <li><a href="real-state.html" class="footer-link">العقارات</a></li>
+                                <li><a href="shops.html" class="footer-link">المحلات</a></li>
+                                <li><a href="services.html" class="footer-link">الخدمات</a></li>
+                                <li><a href="companies.html" class="footer-link">الشركات</a></li>
+                                <li><a href="articles.html" class="footer-link">المقالات</a></li>
+                            </div>
+                            <div class="system-links space-y-4">
+                                <li><a href="privacy-policy.html" class="footer-link">سياسة الخصوصية</a></li>
+                                <li><a href="terms-conditions.html" class="footer-link">الشروط والأحكام</a></li>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="footer-location md:col-span-2 lg:col-span-1">
+                        <div class=" map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.793611748522!2d31.04443110567799!3d29.930583719731825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145854716a316c0f%3A0xaa429dc9eef040ae!2z2K3Yr9in2KbZgiDYo9mD2KrZiNio2LHYjCDZhdit2KfZgdi42Kkg2KfZhNis2YrYstip!5e0!3m2!1sar!2seg!4v1755519534351!5m2!1sar!2seg"
+                                width="100%" height="250" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="contact-us flex flex-wrap items-center gap-4 mt-6">
+                            <div class="email">
+                                <i class="fa-regular fa-envelope-open"></i>
+                                <a href="mailto:info@octobergardens.com"
+                                    class="text-xs md:text-sm">info@octobergardens.com</a>
+                            </div>
+                            <div class="phone">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+201001234567" class="text-xs md:text-sm">+20 100 123 4567</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-color mt-16 relative"></div>
+            <div class="container mt-8">
+                <div class="grid grid-cols-1 md:grid-cols-3  gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على فيسبوك</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على ويكيبيديا</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link ">صفحة حدائق أكتوبر على موقع هيئة المجتمعات
+                                العمرانية</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-color  mt-6 relative"></div>
+            <div class="container my-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li>جميع الحقوق
+                            محفوظة - 2025<a href="#" class="text-primary">October Gardens Guide</a>
+                        </li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a>تم التطوير بواسطة <a href="https://devolum.com/" target="_blank">ديفوليوم</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+
+        <!-- Mobile Menu -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="flex items-center justify-between">
+                    <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-12">
+                    <button class="sidebar-close" id="sidebar-close">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m18 6-12 12" />
+                            <path d="m6 6 12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="sidebar-content">
+                <nav class="sidebar-nav">
+                    <ul class="sidebar-links">
+                        <li><a href="index.html" class="sidebar-link">الرئيسية</a></li>
+                        <li><a href="about-city.html" class="sidebar-link">عن المدينة</a></li>
+                        <li><a href="real-state.html" class="sidebar-link">العقارات</a></li>
+                        <li><a href="shops.html" class="sidebar-link">المحلات</a></li>
+                        <li><a href="services.html" class="sidebar-link">الخدمات</a></li>
+                        <li><a href="companies.html" class="sidebar-link">الشركات</a></li>
+                        <li><a href="articles.html" class="sidebar-link">المقالات</a></li>
+                        <li><a href="contact.html" class="sidebar-link">تواصل معنا</a></li>
+                    </ul>
+                </nav>
+                <div class="sidebar-actions">
+                    <div class="language-selector-mobile">
+                        <span class="language-title">اللغة</span>
+                        <div class="language-trigger-mobile" id="lang-trigger">
+                            <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="selected-flag">
+                            <span id="selected-lang">العربية</span>
+                            <i class="fas fa-chevron-down arrow" id="arrow"></i>
+                        </div>
+                        <div class="language-dropdown-mobile" id="lang-dropdown">
+                            <div class="language-option-mobile active" data-lang="ar">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                <span>العربية</span>
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="language-option-mobile" data-lang="en">
+                                <img src="imgs/En-flag.png" alt="English" class="flag">
+                                <span>English</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="w-full px-5">
+                    <a href="login.html" class="sidebar-login-btn duration-300">سجل الان</a>
+                </button>
+            </div>
+        </div>
+        <!-- End Mobile Menu -->
+    </div>
+
+    <!-- SCRIPTS -->
+    <!-- Tailwind Js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Fancybox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Js -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,136 @@
+<!-- <p>login works!</p> -->
+
+
+<div class="main-devolum-content">
+    <!-- Hero Section -->
+    <div class="page-login">
+        <section class="relative flex items-center bg-section h-52">
+            <div class="container relative z-10 px-5 xl:px-0">
+                <div class="grid grid-cols-2 items-center">
+                    <h1 class=" text-lg md:text-2xl font-bold w-fit text-color">تسجيل الدخول</h1>
+                    <div class="breadcrumb text-end flex justify-end items-center gap-3">
+                        <a href="index.html" class="main-link text-color">الرئيسية</a>
+                        <i class="fa-solid fa-arrow-left text-color"></i>
+                        <p class="about-link text-primary text-sm lg:text-base">تسجيل الدخول</p>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute w-full bottom-0 left-0">
+                <div class="building-footer absolute right-0 bottom-0">
+                    <img src="assets/imgs/building-section.png" alt="مباني السيكشن">
+                </div>
+            </div>
+        </section>
+        <!-- Background Image -->
+        <div class="absolute inset-0 top-[400px] w-full h-full flex items-center justify-center ">
+            <img src="assets/imgs/bg-login.png" alt="خلفية تسجيل الدخول" class="w-full h-full object-contain">
+        </div>
+
+        <div class="container flex items-center justify-center relative z-10 my-16 px-5 xl:px-0">
+            <!-- Contact Form -->
+            <div class="login-form bg-white relative z-10 w-full md:max-w-xl">
+                <div class="login-logo my-10 flex flex-col items-center">
+                    <div class="center-img-logo mb-3">
+                        <img src="assets/imgs/oog-logo.png" alt="شعار الموقع" class="w-28" />
+                    </div>
+                    <div class="title-login text-center">
+                        <p class="text-2xl text-color font-bold mb-2">تسجيل الدخول</p>
+                        <p class="text-subtitle">يرجى إدخال البريد الإلكتروني وكلمة المرور للوصول إلى حسابك</p>
+                    </div>
+                </div>
+                <form action="#" method="POST" class="space-y-4">
+                    <!-- Email -->
+                    <div class="placeholder-color w-full">
+                        <p for="email" class="text-color text-sm font-medium mb-2">البريد
+                            الإلكتروني</p>
+                        <input type="email" id="email" name="email" required placeholder="بريدك الإلكتروني"
+                            class="mt-1 border-color outline-none rounded-lg p-3 bg-section" />
+                    </div>
+
+                    <div class="placeholder-color w-full">
+                        <p for="password" class="text-color text-sm font-medium mb-2">كلمة المرور</p>
+                        <div class="relative">
+                            <input type="password" id="password" name="password" required placeholder="كلمة المرور"
+                                class="mt-1 border-color outline-none rounded-lg p-3 bg-section w-full pl-12" />
+                            <button type="button"
+                                class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500 hover:text-gray-700"
+                                onclick="togglePassword('password')">
+                                <svg id="eye-password" width="22" height="18" viewBox="0 0 22 18" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1.03575 9.3224C0.966665 9.11513 0.966599 8.89073 1.03556 8.68343C2.42392 4.50972 6.36098 1.5 11.001 1.5C15.6389 1.5 19.5744 4.50692 20.9645 8.6776C21.0336 8.88487 21.0337 9.10927 20.9647 9.31658C19.5763 13.4903 15.6393 16.5 10.9993 16.5C6.36139 16.5 2.42583 13.4931 1.03575 9.3224Z"
+                                        stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M14.0002 9C14.0002 10.6569 12.6571 12 11.0002 12C9.34334 12 8.0002 10.6569 8.0002 9C8.0002 7.34315 9.34334 6 11.0002 6C12.6571 6 14.0002 7.34315 14.0002 9Z"
+                                        stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Remember Me -->
+                    <div class="flex justify-between items-center">
+                        <div class="remember-me flex items-center gap-3">
+                            <input type="checkbox" id="remember" class="checkbox-input " value="remember">
+                            <label for="remember" class="text-color cursor-pointer">تذكرني</label>
+                        </div>
+                        <a routerLink="/forget-pass" class="text-primary text-sm font-semibold">نسيت كلمة المرور؟</a>
+                    </div>
+                    <!-- Button Contact Us -->
+                    <a routerLink="/tabels" class="login-btn font-bold text-xs xl:text-sm duration-300 my-6">تسجيل
+                        الدخول</a>
+
+                    <!-- login with social media -->
+                    <div class="flex justify-between items-center ">
+                        <div class="border-color w-20 sm:w-42"></div>
+                        <p class="text-subtitle text-sm">أو سجّل الدخول باستخدام</p>
+                        <div class="border-color w-20 sm:w-42"></div>
+                    </div>
+                    <!-- Icons Social Media -->
+                    <div class="social-icons grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
+                        <a href="#"
+                            class="social-icon border-color w-full text-center items-center py-3 px-2 rounded-lg">
+                            <i class="fa-brands fa-facebook text-[#0866FF]"></i>
+                            فيسبوك
+                        </a>
+                        <div
+                            class="google-link border-color w-full flex justify-center gap-3 items-center py-3 px-2 rounded-lg">
+                            <svg width="24" height="23" viewBox="0 0 29 28" fill="none" class="text-xl"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M28.4999 0V28H0.499878V0H28.4999Z" fill="white" fill-opacity="0.01" />
+                                <path
+                                    d="M25.739 14.2188C25.739 13.2628 25.6614 12.5652 25.4936 11.8418H14.5775V16.1565H20.985C20.8558 17.2288 20.1582 18.8436 18.608 19.9287L18.5863 20.0731L22.0377 22.7469L22.2769 22.7708C24.473 20.7426 25.739 17.7584 25.739 14.2188Z"
+                                    fill="#4285F4" />
+                                <path
+                                    d="M14.5775 25.5864C17.7166 25.5864 20.3519 24.5529 22.2768 22.7702L18.608 19.928C17.6262 20.6127 16.3085 21.0907 14.5775 21.0907C11.5029 21.0907 8.89339 19.0626 7.96317 16.2593L7.82682 16.2709L4.23794 19.0483L4.19101 19.1788C6.10292 22.9768 10.0301 25.5864 14.5775 25.5864Z"
+                                    fill="#34A853" />
+                                <path
+                                    d="M7.96314 16.2597C7.71769 15.5363 7.57564 14.7611 7.57564 13.9602C7.57564 13.1592 7.71769 12.3842 7.95023 11.6607L7.94372 11.5067L4.30987 8.68457L4.19098 8.74112C3.40299 10.3172 2.95084 12.0871 2.95084 13.9602C2.95084 15.8334 3.40299 17.6032 4.19098 19.1792L7.96314 16.2597Z"
+                                    fill="#FBBC05" />
+                                <path
+                                    d="M14.5775 6.82908C16.7606 6.82908 18.2333 7.77212 19.073 8.5602L22.3543 5.35641C20.3391 3.48324 17.7166 2.3335 14.5775 2.3335C10.0301 2.3335 6.10292 4.943 4.19101 8.74099L7.95026 11.6606C8.89339 8.8573 11.5029 6.82908 14.5775 6.82908Z"
+                                    fill="#EB4335" />
+                            </svg>
+                            <a href="#" class="social-icon">
+                                جوجل
+                            </a>
+                        </div>
+                        <a href="#"
+                            class="social-icon border-color w-full text-center items-center py-3 px-2 rounded-lg">
+                            <i class="fa-brands fa-apple text-xl"></i>
+                            أبل
+                        </a>
+                    </div>
+                    <div class="new-account">
+                        <p class="text-center text-sm">ليس لديك حساب؟ <a routerLink="/new-account"
+                                class="text-primary"> أنشئ حساباً
+                                الآن</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</div>

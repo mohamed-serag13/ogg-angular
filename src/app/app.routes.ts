@@ -1,0 +1,51 @@
+import { Routes } from '@angular/router';
+import { Home } from './pages/home/home';
+import { About } from './pages/about/about';
+import { RealState } from './pages/real-states/real-state/real-state';
+import {RealDescription} from "./pages/real-states/real-description/real-description";
+import { Shops } from './pages/all-shops/shops/shops';
+import { ShopsDescription } from './pages/all-shops/shops-description/shops-description';
+import { Service } from './pages/services/service/service';
+import { ServiceCategories } from './pages/services/service-categories/service-categories';
+import { ServiceDescription } from './pages/services/service-description/service-description';
+import { CampainesCategories } from './pages/campaines/campaines-categories/campaines-categories';
+import { CampainesDescription } from './pages/campaines/campaines-description/campaines-description';
+import { CampainesSingle } from './pages/campaines/campaines-single/campaines-single';
+import { SingleArticle } from './pages/articles/single-article/single-article';
+import { ArticleDescription } from './pages/articles/article-description/article-description';
+import { Contact } from './pages/contact/contact';
+import { Login } from './pages/login-pages/login/login';
+import { Tabels } from './pages/login-pages/tabels/tabels';
+import { ForgetPass } from './pages/login-pages/forget-pass/forget-pass';
+import { VerificationCode } from './pages/login-pages/verification-code/verification-code';
+import { ResetPassword } from './pages/login-pages/reset-password/reset-password';
+import { NewAccount } from './pages/login-pages/new-account/new-account';
+import { TermsComditions } from './pages/definitions/terms-conditions/terms-comditions';
+import { PrivacyPolicy } from './pages/definitions/privacy-policy/privacy-policy';
+
+export const routes: Routes = [
+    { path: '', component: Home },
+    { path: 'home', component: Home },
+    { path: 'about', component: About },
+    { path: 'real-state', component: RealState },
+    { path: 'real-state-description', component: RealDescription },
+    { path: 'shops', component: Shops },
+    { path: 'shops-description', component: ShopsDescription },
+    { path: 'services', component: Service },
+    { path: 'service-categories', component: ServiceCategories },
+    { path: 'campaines-categories', component: CampainesCategories },
+    { path: 'service-description', component: ServiceDescription },
+    { path: 'campaines-description', component: CampainesDescription },
+    { path: 'campaines-single', component: CampainesSingle },
+    { path: 'single-article', component: SingleArticle },
+    { path: 'article-description', component: ArticleDescription },
+    { path: 'contact', component: Contact },
+    { path: 'login', component: Login },
+    { path: 'tabels', component: Tabels },
+    { path: 'forget-pass', component: ForgetPass },
+    { path: 'verification-code', component: VerificationCode },
+    { path: 'reset-password', component: ResetPassword },
+    { path: 'new-account', component: NewAccount },
+    { path: 'terms-conditions', component: TermsComditions },
+    { path: 'privacy-policy', component: PrivacyPolicy }
+];

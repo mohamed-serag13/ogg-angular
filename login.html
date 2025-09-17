@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" scroll="smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Swiper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Tailwind CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4/dist/tailwind.min.css" />
+    <!-- Fancybox JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+    <!--Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="imgs/oog-logo.png" />
+    <title>October Gardens Guide</title>
+</head>
+
+<body>
+    <div class="main-devolum-content">
+        <!-- Hero Section -->
+        <div class="page-login">
+            <!-- Navigation Bar -->
+            <nav class="navbar py-5">
+                <div class="nav-container container flex justify-between items-center px-5 xl:px-0">
+                    <div class="nav-logo flex items-center">
+                        <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-16 xl:w-28 lg:ml-6 xl:ml-12">
+
+                        <ul class="nav-links  hidden lg:flex text-xs lg:text-sm xl:text-base gap-6 font-medium ">
+                            <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                            <li><a href="about-city.html" class="nav-link">عن المدينة</a></li>
+                            <li><a href="real-state.html" class="nav-link">العقارات</a></li>
+                            <li><a href="shops.html" class="nav-link">المحلات</a></li>
+                            <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                            <li><a href="companies.html" class="nav-link">الشركات</a></li>
+                            <li><a href="articles.html" class="nav-link">المقالات</a></li>
+                            <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-toggle flex lg:hidden items-center space-x-4" id="menu-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-align-justify-icon lucide-align-justify">
+                            <path d="M3 12h18" />
+                            <path d="M3 18h18" />
+                            <path d="M3 6h18" />
+                        </svg>
+                    </div>
+
+                    <div class="nav-actions hidden lg:flex items-center gap-3">
+                        <div class="language-selector-mobile">
+                            <div class="language-trigger-mobile" id="navbar-lang-trigger">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="navbar-selected-flag">
+                                <span id="navbar-selected-lang">العربية</span>
+                                <i class="fas fa-chevron-down arrow" id="navbar-arrow"></i>
+                            </div>
+                            <div class="language-dropdown-mobile" id="navbar-lang-dropdown">
+                                <div class="language-option-mobile active" data-lang="ar">
+                                    <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                    <span>العربية</span>
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="language-option-mobile" data-lang="en">
+                                    <img src="imgs/En-flag.png" alt="English" class="flag">
+                                    <span>English</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Login Button -->
+                        <a href="login.html" class="login-btn font-bold text-xs xl:text-sm duration-300">سجل الان</a>
+                    </div>
+                </div>
+            </nav>
+            <section class="relative flex items-center bg-section h-52">
+                <div class="container relative z-10 px-5 xl:px-0">
+                    <div class="grid grid-cols-2 items-center">
+                        <h1 class=" text-lg md:text-2xl font-bold w-fit text-color">تسجيل الدخول</h1>
+                        <div class="breadcrumb text-end flex justify-end items-center gap-3">
+                            <a href="index.html" class="main-link text-color">الرئيسية</a>
+                            <i class="fa-solid fa-arrow-left text-color"></i>
+                            <p class="about-link text-primary text-sm lg:text-base">تسجيل الدخول</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute w-full bottom-0 left-0">
+                    <div class="building-footer absolute right-0 bottom-0">
+                        <img src="imgs/building-section.png" alt="مباني السيكشن">
+                    </div>
+                </div>
+            </section>
+            <!-- Background Image -->
+            <div class="absolute inset-0 top-[400px] w-full h-full flex items-center justify-center ">
+                <img src="imgs/bg-login.png" alt="خلفية تسجيل الدخول" class="w-full h-full object-contain">
+            </div>
+
+            <div class="container flex items-center justify-center relative z-10 my-16 px-5 xl:px-0">
+                <!-- Contact Form -->
+                <div class="login-form bg-white relative z-10 w-full md:max-w-xl">
+                    <div class="login-logo my-10 flex flex-col items-center">
+                        <div class="center-img-logo mb-3">
+                            <img src="imgs/oog-logo.png" alt="شعار الموقع" class="w-28" />
+                        </div>
+                        <div class="title-login text-center">
+                            <p class="text-2xl text-color font-bold mb-2">تسجيل الدخول</p>
+                            <p class="text-subtitle">يرجى إدخال البريد الإلكتروني وكلمة المرور للوصول إلى حسابك</p>
+                        </div>
+                    </div>
+                    <form action="#" method="POST" class="space-y-4">
+                        <!-- Email -->
+                        <div class="placeholder-color w-full">
+                            <p for="email" class="text-color text-sm font-medium mb-2">البريد
+                                الإلكتروني</p>
+                            <input type="email" id="email" name="email" required placeholder="بريدك الإلكتروني"
+                                class="mt-1 border-color outline-none rounded-lg p-3 bg-section" />
+                        </div>
+
+                        <div class="placeholder-color w-full">
+                            <p for="password" class="text-color text-sm font-medium mb-2">كلمة المرور</p>
+                            <div class="relative">
+                                <input type="password" id="password" name="password" required placeholder="كلمة المرور"
+                                    class="mt-1 border-color outline-none rounded-lg p-3 bg-section w-full pl-12" />
+                                <button type="button"
+                                    class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500 hover:text-gray-700"
+                                    onclick="togglePassword('password')">
+                                    <svg id="eye-password" width="22" height="18" viewBox="0 0 22 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M1.03575 9.3224C0.966665 9.11513 0.966599 8.89073 1.03556 8.68343C2.42392 4.50972 6.36098 1.5 11.001 1.5C15.6389 1.5 19.5744 4.50692 20.9645 8.6776C21.0336 8.88487 21.0337 9.10927 20.9647 9.31658C19.5763 13.4903 15.6393 16.5 10.9993 16.5C6.36139 16.5 2.42583 13.4931 1.03575 9.3224Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                        <path
+                                            d="M14.0002 9C14.0002 10.6569 12.6571 12 11.0002 12C9.34334 12 8.0002 10.6569 8.0002 9C8.0002 7.34315 9.34334 6 11.0002 6C12.6571 6 14.0002 7.34315 14.0002 9Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Remember Me -->
+                        <div class="flex justify-between items-center">
+                            <div class="remember-me flex items-center gap-3">
+                                <input type="checkbox" id="remember" class="checkbox-input " value="remember">
+                                <label for="remember" class="text-color cursor-pointer">تذكرني</label>
+                            </div>
+                            <a href="forget-pass.html" class="text-primary text-sm font-semibold">نسيت كلمة المرور؟</a>
+                        </div>
+                        <!-- Button Contact Us -->
+                        <a href="tabels.html" class="login-btn font-bold text-xs xl:text-sm duration-300 my-6">تسجيل
+                            الدخول</a>
+
+                        <!-- login with social media -->
+                        <div class="flex justify-between items-center ">
+                            <div class="border-color w-20 sm:w-42"></div>
+                            <p class="text-subtitle text-sm">أو سجّل الدخول باستخدام</p>
+                            <div class="border-color w-20 sm:w-42"></div>
+                        </div>
+                        <!-- Icons Social Media -->
+                        <div class="social-icons grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
+                            <a href="#"
+                                class="social-icon border-color w-full text-center items-center py-3 px-2 rounded-lg">
+                                <i class="fa-brands fa-facebook text-[#0866FF]"></i>
+                                فيسبوك
+                            </a>
+                            <div
+                                class="google-link border-color w-full flex justify-center gap-3 items-center py-3 px-2 rounded-lg">
+                                <svg width="24" height="23" viewBox="0 0 29 28" fill="none" class="text-xl"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M28.4999 0V28H0.499878V0H28.4999Z" fill="white" fill-opacity="0.01" />
+                                    <path
+                                        d="M25.739 14.2188C25.739 13.2628 25.6614 12.5652 25.4936 11.8418H14.5775V16.1565H20.985C20.8558 17.2288 20.1582 18.8436 18.608 19.9287L18.5863 20.0731L22.0377 22.7469L22.2769 22.7708C24.473 20.7426 25.739 17.7584 25.739 14.2188Z"
+                                        fill="#4285F4" />
+                                    <path
+                                        d="M14.5775 25.5864C17.7166 25.5864 20.3519 24.5529 22.2768 22.7702L18.608 19.928C17.6262 20.6127 16.3085 21.0907 14.5775 21.0907C11.5029 21.0907 8.89339 19.0626 7.96317 16.2593L7.82682 16.2709L4.23794 19.0483L4.19101 19.1788C6.10292 22.9768 10.0301 25.5864 14.5775 25.5864Z"
+                                        fill="#34A853" />
+                                    <path
+                                        d="M7.96314 16.2597C7.71769 15.5363 7.57564 14.7611 7.57564 13.9602C7.57564 13.1592 7.71769 12.3842 7.95023 11.6607L7.94372 11.5067L4.30987 8.68457L4.19098 8.74112C3.40299 10.3172 2.95084 12.0871 2.95084 13.9602C2.95084 15.8334 3.40299 17.6032 4.19098 19.1792L7.96314 16.2597Z"
+                                        fill="#FBBC05" />
+                                    <path
+                                        d="M14.5775 6.82908C16.7606 6.82908 18.2333 7.77212 19.073 8.5602L22.3543 5.35641C20.3391 3.48324 17.7166 2.3335 14.5775 2.3335C10.0301 2.3335 6.10292 4.943 4.19101 8.74099L7.95026 11.6606C8.89339 8.8573 11.5029 6.82908 14.5775 6.82908Z"
+                                        fill="#EB4335" />
+                                </svg>
+                                <a href="#" class="social-icon">
+                                    جوجل
+                                </a>
+                            </div>
+                            <a href="#"
+                                class="social-icon border-color w-full text-center items-center py-3 px-2 rounded-lg">
+                                <i class="fa-brands fa-apple text-xl"></i>
+                                أبل
+                            </a>
+                            </a>
+                        </div>
+                        <div class="new-account">
+                            <p class="text-center text-sm">ليس لديك حساب؟ <a href="create-new-account.html"
+                                    class="text-primary"> أنشئ حساباً
+                                    الآن</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Start Footer -->
+        <footer class="relative z-10 bg-white overflow-hidden">
+            <div class="newsletter py-12 bg-linear">
+                <div class="container grid grid-cols-1 md:grid-cols-2 items-center px-5 lg:px-0">
+                    <p class="text-white font-bold text-2xl lg:text-3xl">اشترك في النشرة البريديه</p>
+                    <div class="email-form relative mt-8 md:mt-0">
+                        <div class="email-input rounded-lg bg-white py-5 px-3">
+                            <input type="email" required aria-describedby="email-input" name="email"
+                                placeholder="إدخال البريد الإلكتروني" id="email-input"
+                                class="text-gray-800 w-fit text-sm md:text-base outline-none p-3" />
+                        </div>
+                        <div class="absolute bottom-4 left-3 w-fit h-fit flex justify-center">
+                            <a href="#"
+                                class="w-fit bg-primary duration-300 text-white px-8 py-4 rounded-lg font-medium hover:bg-opacity-90 transition-all">
+                                <span id="send-to"> اشتراك </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute w-full bottom-0 left-0">
+                <div class="building-footer absolute left-0 bottom-0">
+                    <img src=" imgs/footer-buildings.png" alt="مباني الفوتر">
+                </div>
+            </div>
+            <div class="container mt-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10 px-5 md:px-0">
+                    <div class="footer-logo max-w-2xs">
+                        <div class="footer-text-logo space-y-4">
+                            <img src="imgs/oog-logo.png" alt="لوجو أكتوبر جاردنز">
+                            <p class="text-border">دليلك الشامل لكل ما تحتاجه داخل مدينة حدائق أكتوبر.</p>
+                        </div>
+                        <div class="social-icons flex items-center gap-4 mt-6">
+                            <a href="https://wa.me/01097578953" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                            <a href="https://facebook.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                            <a href="https://instagram.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-square-instagram"></i>
+                            </a>
+                            <a href="https://twitter.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-links space-y-8">
+                        <p class=" font-bold text-2xl">روابط سريعة</p>
+                        <ul class="links flex gap-12">
+                            <div class="weblinks space-y-4">
+                                <li><a href="about-city.html" class="footer-link">عن المدينة</a></li>
+                                <li><a href="real-state.html" class="footer-link">العقارات</a></li>
+                                <li><a href="shops.html" class="footer-link">المحلات</a></li>
+                                <li><a href="services.html" class="footer-link">الخدمات</a></li>
+                                <li><a href="companies.html" class="footer-link">الشركات</a></li>
+                                <li><a href="articles.html" class="footer-link">المقالات</a></li>
+                            </div>
+                            <div class="system-links space-y-4">
+                                <li><a href="privacy-policy.html" class="footer-link">سياسة الخصوصية</a></li>
+                                <li><a href="terms-conditions.html" class="footer-link">الشروط والأحكام</a></li>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="footer-location md:col-span-2 lg:col-span-1">
+                        <div class=" map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.793611748522!2d31.04443110567799!3d29.930583719731825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145854716a316c0f%3A0xaa429dc9eef040ae!2z2K3Yr9in2KbZgiDYo9mD2KrZiNio2LHYjCDZhdit2KfZgdi42Kkg2KfZhNis2YrYstip!5e0!3m2!1sar!2seg!4v1755519534351!5m2!1sar!2seg"
+                                width="100%" height="250" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="contact-us flex flex-wrap items-center gap-4 mt-6">
+                            <div class="email">
+                                <i class="fa-regular fa-envelope-open"></i>
+                                <a href="mailto:info@octobergardens.com"
+                                    class="text-xs md:text-sm">info@octobergardens.com</a>
+                            </div>
+                            <div class="phone">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+201001234567" class="text-xs md:text-sm">+20 100 123 4567</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-color mt-16 relative"></div>
+            <div class="container mt-8">
+                <div class="grid grid-cols-1 md:grid-cols-3  gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على فيسبوك</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على ويكيبيديا</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link ">صفحة حدائق أكتوبر على موقع هيئة المجتمعات
+                                العمرانية</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-color  mt-6 relative"></div>
+            <div class="container my-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li>جميع الحقوق
+                            محفوظة - 2025<a href="#" class="text-primary">October Gardens Guide</a>
+                        </li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a>تم التطوير بواسطة <a href="https://devolum.com/" target="_blank">ديفوليوم</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+
+        <!-- Mobile Menu -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="flex items-center justify-between">
+                    <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-12">
+                    <button class="sidebar-close" id="sidebar-close">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m18 6-12 12" />
+                            <path d="m6 6 12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="sidebar-content">
+                <nav class="sidebar-nav">
+                    <ul class="sidebar-links">
+                        <li><a href="index.html" class="sidebar-link">الرئيسية</a></li>
+                        <li><a href="about-city.html" class="sidebar-link">عن المدينة</a></li>
+                        <li><a href="real-state.html" class="sidebar-link">العقارات</a></li>
+                        <li><a href="shops.html" class="sidebar-link">المحلات</a></li>
+                        <li><a href="services.html" class="sidebar-link">الخدمات</a></li>
+                        <li><a href="companies.html" class="sidebar-link">الشركات</a></li>
+                        <li><a href="articles.html" class="sidebar-link">المقالات</a></li>
+                        <li><a href="contact.html" class="sidebar-link">تواصل معنا</a></li>
+                    </ul>
+                </nav>
+                <div class="sidebar-actions">
+                    <div class="language-selector-mobile">
+                        <span class="language-title">اللغة</span>
+                        <div class="language-trigger-mobile" id="lang-trigger">
+                            <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="selected-flag">
+                            <span id="selected-lang">العربية</span>
+                            <i class="fas fa-chevron-down arrow" id="arrow"></i>
+                        </div>
+                        <div class="language-dropdown-mobile" id="lang-dropdown">
+                            <div class="language-option-mobile active" data-lang="ar">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                <span>العربية</span>
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="language-option-mobile" data-lang="en">
+                                <img src="imgs/En-flag.png" alt="English" class="flag">
+                                <span>English</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="w-full px-5">
+                    <a href="login.html" class="sidebar-login-btn duration-300">سجل الان</a>
+                </button>
+            </div>
+        </div>
+        <!-- End Mobile Menu -->
+    </div>
+
+    <!-- SCRIPTS -->
+    <!-- Tailwind Js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Fancybox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    <!-- Custom Js -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

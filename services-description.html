@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" scroll="smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Swiper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Tailwind CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4/dist/tailwind.min.css" />
+    <!-- Fancybox JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+    <!--Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- AOS Animeation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="imgs/oog-logo.png" />
+    <title>October Gardens Guide</title>
+</head>
+
+<body>
+    <div class="main-devolum-content">
+        <!-- Hero Section -->
+        <div class="about-section ">
+            <!-- Navigation Bar -->
+            <nav class="navbar py-5">
+                <div class="nav-container container flex justify-between items-center px-5 xl:px-0">
+                    <div class="nav-logo flex items-center">
+                        <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-16 xl:w-28 lg:ml-6 xl:ml-12">
+
+                        <ul class="nav-links  hidden lg:flex text-xs lg:text-sm xl:text-base gap-6 font-medium ">
+                            <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                            <li><a href="about-city.html" class="nav-link">عن المدينة</a></li>
+                            <li><a href="real-state.html" class="nav-link">العقارات</a></li>
+                            <li><a href="shops.html" class="nav-link">المحلات</a></li>
+                            <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                            <li><a href="companies.html" class="nav-link">الشركات</a></li>
+                            <li><a href="articles.html" class="nav-link">المقالات</a></li>
+                            <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-toggle flex lg:hidden items-center space-x-4" id="menu-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-align-justify-icon lucide-align-justify">
+                            <path d="M3 12h18" />
+                            <path d="M3 18h18" />
+                            <path d="M3 6h18" />
+                        </svg>
+                    </div>
+
+                    <div class="nav-actions hidden lg:flex items-center gap-3">
+                        <div class="language-selector-mobile">
+                            <div class="language-trigger-mobile" id="navbar-lang-trigger">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="navbar-selected-flag">
+                                <span id="navbar-selected-lang">العربية</span>
+                                <i class="fas fa-chevron-down arrow" id="navbar-arrow"></i>
+                            </div>
+                            <div class="language-dropdown-mobile" id="navbar-lang-dropdown">
+                                <div class="language-option-mobile active" data-lang="ar">
+                                    <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                    <span>العربية</span>
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="language-option-mobile" data-lang="en">
+                                    <img src="imgs/En-flag.png" alt="English" class="flag">
+                                    <span>English</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Login Button -->
+                        <a href="login.html" class="login-btn font-bold text-xs xl:text-sm duration-300">سجل الان</a>
+                    </div>
+                </div>
+            </nav>
+            <section class="relative flex items-center bg-section h-52">
+                <div class="container relative z-10 px-5 xl:px-0">
+                    <div class="flex justify-between gap-6 flex-wrap items-center">
+                        <h1 class=" text-lg md:text-2xl font-bold w-fit text-color" data-aos="fade-down">مستشفى حدائق
+                            أكتوبر العام</h1>
+                        <div class="breadcrumb text-end flex flex-wrap items-center gap-3" data-aos="fade-up">
+                            <a href="index.html" class="main-link text-color">الرئيسية</a>
+                            <i class="fa-solid fa-arrow-left text-color"></i>
+                            <a href="services.html" class="about-link text-sm lg:text-base">الخدمات</a>
+                            <i class="fa-solid fa-arrow-left text-color"></i>
+                            <a href="services-categories.html" class="about-link text-sm lg:text-base">الخدمات
+                                الطبية</a>
+                            <i class="fa-solid fa-arrow-left text-color"></i>
+                            <p class="about-link text-primary text-xs lg:text-base">مستشفى حدائق أكتوبر العام</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute w-full bottom-0 left-0">
+                    <div class="building-footer absolute right-0 bottom-0">
+                        <img src="imgs/building-section.png" alt="مباني السيكشن">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="container px-5 xl:px-0 my-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-0 lg:gap-6">
+                <!-- Right Side -->
+                <div class="col-span-3 lg:col-span-2 mb-12 lg:mb-0" data-aos="fade-down">
+                    <div class="property-photo-details">
+                        <div class="main-photo-fancy">
+                            <a data-fancybox="gallery" href="imgs/hospital.jpg">
+                                <div class="main-photo-description">
+                                    <img src=" imgs/hospital.jpg" alt="الصوره الرئيسية لفانسي بوكس"
+                                        class="w-full h-full object-cover rounded-xl">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="flex items-center gap-6 mt-4">
+                            <a data-fancybox="gallery" class="w-96 h-20 sm:h-28 md:h-48" href="imgs/hospital-1.jpg">
+                                <img src="imgs/hospital-1.jpg" alt="الصوره 2 لفانسي بوكس"
+                                    class="w-96 h-full object-cover rounded-xl">
+                            </a>
+                            <a data-fancybox="gallery" class="w-96 h-20 sm:h-28 md:h-48" href="imgs/hospital-2.jpg">
+                                <img src="imgs/hospital-2.jpg" alt="الصوره 3 لفانسي بوكس"
+                                    class="w-96 h-full object-cover rounded-xl">
+                            </a>
+                            <a data-fancybox="gallery" class="w-96 h-20 sm:h-28 md:h-48" href="imgs/hospital-3.jpg">
+                                <img src="imgs/hospital-3.jpg" alt="الصوره 3  للمستشفي"
+                                    class="w-96 h-full object-cover rounded-xl">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="border-color w-full rounded-xl mt-10">
+                        <div class="price-container  p-5">
+                            <div class="price space-y-4">
+                                <div class="hospital-time-date flex justify-between">
+                                    <div class=" hospital-header space-y-2">
+                                        <div class="rate-shops flex items-center gap-2">
+                                            <div class="star">
+                                                <i class="fa-solid fa-star p-1 text-primary"></i>
+                                            </div>
+                                            <p class="text-subtitle text-sm">4.5 / 5 (120 تقييم)</p>
+                                        </div>
+                                        <div class="text-hospital space-y-2">
+                                            <p class=" font-bold text-color text-2xl">مستشفى حدائق أكتوبر العام</p>
+                                        </div>
+                                    </div>
+                                    <!-- Save and Share buttons -->
+                                    <div class=" buttons flex flex-wrap md:nowrap justify-center items-center gap-4">
+                                        <a href="#"
+                                            class="save bg-white border-color py-2 px-4 rounded-lg flex items-center gap-2">
+                                            <svg width="18" height="16" viewBox="0 0 18 16" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M2.172 2.67208C2.92211 1.9222 3.93934 1.50093 5 1.50093C6.06066 1.50093 7.07789 1.9222 7.828 2.67208L9 3.84308L10.172 2.67208C10.541 2.29004 10.9824 1.98531 11.4704 1.77567C11.9584 1.56604 12.4833 1.45569 13.0144 1.45108C13.5455 1.44646 14.0722 1.54767 14.5638 1.74879C15.0554 1.94992 15.502 2.24693 15.8776 2.6225C16.2531 2.99807 16.5502 3.44468 16.7513 3.93626C16.9524 4.42785 17.0536 4.95457 17.049 5.48569C17.0444 6.0168 16.934 6.54168 16.7244 7.0297C16.5148 7.51771 16.21 7.95909 15.828 8.32808L9 15.1571L2.172 8.32808C1.42212 7.57797 1.00085 6.56074 1.00085 5.50008C1.00085 4.43942 1.42212 3.42219 2.172 2.67208V2.67208Z"
+                                                    stroke="#3B910D" stroke-width="1.5" stroke-linejoin="round"
+                                                    class="text-primary" />
+                                            </svg>
+                                            <p class="text-black text-xs md:text-sm">حفظ</p>
+                                        </a>
+                                        <!-- Share button -->
+                                        <a href="#"
+                                            class="share bg-white border-color py-2 px-4 rounded-lg flex items-center gap-2">
+                                            <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M5.01434 8.58925C4.69413 8.01409 4.08 7.625 3.375 7.625C2.33947 7.625 1.5 8.46447 1.5 9.5C1.5 10.5355 2.33947 11.375 3.375 11.375C4.08 11.375 4.69413 10.9859 5.01434 10.4107M5.01434 8.58925C5.16447 8.85891 5.25 9.16947 5.25 9.5C5.25 9.83053 5.16447 10.1411 5.01434 10.4107M5.01434 8.58925L12.9857 4.16075M5.01434 10.4107L12.9857 14.8393M12.9857 14.8393C12.8355 15.1089 12.75 15.4195 12.75 15.75C12.75 16.7855 13.5895 17.625 14.625 17.625C15.6605 17.625 16.5 16.7855 16.5 15.75C16.5 14.7145 15.6605 13.875 14.625 13.875C13.92 13.875 13.3059 14.2641 12.9857 14.8393ZM12.9857 4.16075C13.3059 4.73591 13.92 5.125 14.625 5.125C15.6605 5.125 16.5 4.28553 16.5 3.25C16.5 2.21447 15.6605 1.375 14.625 1.375C13.5895 1.375 12.75 2.21447 12.75 3.25C12.75 3.58053 12.8355 3.89109 12.9857 4.16075Z"
+                                                    stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round" class="text-primary" />
+                                            </svg>
+                                            <p class="text-black text-xs md:text-sm">مشاركة</p>
+                                        </a>
+                                    </div>
+                                </div>
+
+
+                                <div class="hours-location space-y-3">
+                                    <div class="date-location flex flex-wrap sm:flex-nowraps items-center gap-2">
+                                        <!-- Date -->
+                                        <div class="date flex items-center gap-2">
+                                            <svg width="20" height="21" viewBox="0 0 20 21" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M5.625 3V4.875M14.375 3V4.875M2.5 16.125V6.75C2.5 5.71447 3.33947 4.875 4.375 4.875H15.625C16.6605 4.875 17.5 5.71447 17.5 6.75V16.125M2.5 16.125C2.5 17.1605 3.33947 18 4.375 18H15.625C16.6605 18 17.5 17.1605 17.5 16.125M2.5 16.125V9.875C2.5 8.83947 3.33947 8 4.375 8H15.625C16.6605 8 17.5 8.83947 17.5 9.875V16.125"
+                                                    stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg>
+                                            <p class="text-subtitle text-xs md:text-sm">1 أغسطس 2025</p>
+                                        </div>
+                                        <p class="text-subtitle">|</p>
+                                        <!-- Location -->
+                                        <div class="location flex items-center gap-2">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-map-pin-icon lucide-map-pin special-build-color">
+                                                <path d=" M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539
+                                            20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                <circle cx="12" cy="10" r="3" />
+                                            </svg>
+                                            <p class="text-subtitle text-xs sm:text-sm">سنتر الحي السابع – حدائق أكتوبر
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="working-hours">
+                                        <div class="hours flex items-center gap-2">
+                                            <div class="hour-icon"><svg width="17" height="17" viewBox="0 0 17 17"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M10.9921 11.0865C11.385 11.2175 11.8098 11.0051 11.9408 10.6122C12.0717 10.2192 11.8594 9.79447 11.4664 9.66349L11.2292 10.375L10.9921 11.0865ZM8.41675 9.4375H7.66675C7.66675 9.76032 7.87332 10.0469 8.17958 10.149L8.41675 9.4375ZM9.16675 5.51739C9.16675 5.10318 8.83096 4.76739 8.41675 4.76739C8.00253 4.76739 7.66675 5.10318 7.66675 5.51739H8.41675H9.16675ZM11.2292 10.375L11.4664 9.66349L8.65392 8.72599L8.41675 9.4375L8.17958 10.149L10.9921 11.0865L11.2292 10.375ZM8.41675 9.4375H9.16675V5.51739H8.41675H7.66675V9.4375H8.41675ZM15.9167 8.5H15.1667C15.1667 12.2279 12.1447 15.25 8.41675 15.25V16V16.75C12.9731 16.75 16.6667 13.0563 16.6667 8.5H15.9167ZM8.41675 16V15.25C4.68883 15.25 1.66675 12.2279 1.66675 8.5H0.916748H0.166748C0.166748 13.0563 3.8604 16.75 8.41675 16.75V16ZM0.916748 8.5H1.66675C1.66675 4.77208 4.68883 1.75 8.41675 1.75V1V0.25C3.8604 0.25 0.166748 3.94365 0.166748 8.5H0.916748ZM8.41675 1V1.75C12.1447 1.75 15.1667 4.77208 15.1667 8.5H15.9167H16.6667C16.6667 3.94365 12.9731 0.25 8.41675 0.25V1Z"
+                                                        fill="#999999" />
+                                                </svg>
+                                            </div>
+                                            <p class="text-subtitle text-sm">ساعات العمل:</p>
+                                        </div>
+                                        <div class="text-color mt-3 flex flex-wrap items-center justify-between gap-4">
+                                            <p class="text-subtitle">يوميًا من 8 ص إلى 12 منتصف الليل</p>
+                                            <p class="text-subtitle">الجمعة: من 10 ص إلى 8 ص</p>
+                                            <p class="text-subtitle">قسم الطوارئ يعمل 24 ساعة</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Property Description -->
+                        <div class="border-t-color p-5 mt-6">
+                            <p class="text-color font-bold mb-4">الوصف</p>
+                            <p class="text-subtitle">
+                                مستشفى حدائق أكتوبر العام يقدم خدمات طبية متكاملة على مدار 24 ساعة، مع أحدث الأجهزة
+                                الطبية وأمهر الأطباء في مختلف التخصصات، بالإضافة إلى قسم طوارئ مجهز بالكامل لاستقبال
+                                الحالات الحرجة.
+                            </p>
+                        </div>
+
+                        <!-- Features -->
+                        <div class=" border-t-color p-5 mt-6">
+                            <p class="text-color font-bold mb-4"> الخدمات المتوفرة</p>
+                            <div class="house-specifications grid grid-cols-2 rounded-xl">
+                                <!-- Text-1 -->
+                                <div class="property-type flex gap-2 items-center p-3">
+                                    <div class="rounded-full p-2 bg-icon-details">
+                                        <svg width="9" height="8" viewBox="0 0 9 8" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M1.66669 4.419C2.29431 4.87546 3.54957 6.13071 4.06308 6.98657C4.69071 5.6172 6.28831 2.53612 8.00002 1.16675"
+                                                stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg>
+                                    </div>
+                                    <p class="text-color text-xs md:text-sm font-medium">توصيل للمنازل</p>
+                                </div>
+                                <!-- Text-2 -->
+                                <div class="property-type flex gap-2 items-center p-3">
+                                    <div class="rounded-full p-2 bg-icon-details">
+                                        <svg width="9" height="8" viewBox="0 0 9 8" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M1.66669 4.419C2.29431 4.87546 3.54957 6.13071 4.06308 6.98657C4.69071 5.6172 6.28831 2.53612 8.00002 1.16675"
+                                                stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg>
+                                    </div>
+                                    <p class="text-color text-xs md:text-sm font-medium">عروض يومية</p>
+                                </div>
+                                <!-- Text-3 -->
+                                <div class="property-type flex gap-2 items-center p-3">
+                                    <div class="rounded-full p-2 bg-icon-details">
+                                        <svg width="9" height="8" viewBox="0 0 9 8" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M1.66669 4.419C2.29431 4.87546 3.54957 6.13071 4.06308 6.98657C4.69071 5.6172 6.28831 2.53612 8.00002 1.16675"
+                                                stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg>
+                                    </div>
+                                    <p class="text-color text-xs md:text-sm font-medium">منتجات طازجة يوميًا</p>
+                                </div>
+
+                                <!-- Text-4 -->
+                                <div class="property-type flex gap-2 items-center p-3">
+                                    <div class="rounded-full p-2 bg-icon-details">
+                                        <svg width="9" height="8" viewBox="0 0 9 8" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M1.66669 4.419C2.29431 4.87546 3.54957 6.13071 4.06308 6.98657C4.69071 5.6172 6.28831 2.53612 8.00002 1.16675"
+                                                stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg>
+                                    </div>
+                                    <p class="text-color text-xs md:text-sm font-medium">الدفع ببطاقة فيزا</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Left Side -->
+                <div class="sellerContact sticky top-5 col-span-3 lg:col-span-1 h-fit pt-12" data-aos="fade-up">
+                    <div class="concept-group bg-white flex justify-center w-full h-auto rounded-xl">
+                        <!-- Seller Avatar -->
+                        <div class="seller-avatar w-full">
+                            <div class="relative border-color rounded-2xl">
+                                <div class="flex justify-center">
+                                    <div class="photo-saller p-6 w-fit border-color bg-white rounded-full  mt-[-60px]">
+                                        <img src="imgs/hospital-logo.png" alt="Hospital Logo"
+                                            class="w-22 h-22 rounded-full object-cover border-color">
+                                    </div>
+                                </div>
+                                <!-- Seller Info -->
+                                <div class="text-concept text-center my-2">
+                                    <div class="title">
+                                        <p class="text-color mb-2">المعلن</p>
+                                        <p class="font-bold text-color">مستشفى حدائق أكتوبر العام</p>
+                                    </div>
+
+                                    <div class="border-color mt-4"></div>
+                                    <div class="hospital-emails my-2 space-y-2">
+                                        <div class=" hospital-site flex justify-center items-center gap-2">
+                                            <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M12.5 21.4957C16.6926 21.4957 20.2156 18.6289 21.2157 14.7487M12.5 21.4957C8.30742 21.4957 4.78442 18.6289 3.7843 14.7487M12.5 21.4957C14.9853 21.4957 17 17.4663 17 12.4957C17 7.52516 14.9853 3.49573 12.5 3.49573M12.5 21.4957C10.0147 21.4957 8 17.4663 8 12.4957C8 7.52516 10.0147 3.49573 12.5 3.49573M12.5 3.49573C15.8652 3.49573 18.799 5.34267 20.3431 8.07818M12.5 3.49573C9.13481 3.49573 6.20099 5.34267 4.65692 8.07818M20.3431 8.07818C18.2397 9.89612 15.4983 10.9957 12.5 10.9957C9.50172 10.9957 6.76027 9.89612 4.65692 8.07818M20.3431 8.07818C21.0797 9.38316 21.5 10.8904 21.5 12.4957C21.5 13.2737 21.4013 14.0286 21.2157 14.7487M21.2157 14.7487C18.6334 16.1805 15.6619 16.9957 12.5 16.9957C9.3381 16.9957 6.36662 16.1805 3.7843 14.7487M3.7843 14.7487C3.59871 14.0286 3.5 13.2737 3.5 12.4957C3.5 10.8904 3.92032 9.38316 4.65692 8.07818"
+                                                    stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg>
+                                            <a href="https://www.hospital.com" target="_blank" rel="noopener"
+                                                class="text-color text-sm">www.hospital.com</a>
+                                        </div>
+                                        <div class="border-color my-2"></div>
+                                        <div class="hospital-site flex justify-center items-center gap-2">
+                                            <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M22.25 9.4957V10.4018C22.25 11.2295 21.7955 11.9904 21.0667 12.3828L14.5893 15.8707M2.75 9.4957V10.4018C2.75 11.2295 3.20448 11.9904 3.93328 12.3828L10.4107 15.8707M19.25 18.3803L14.5893 15.8707M14.5893 15.8707L13.5667 15.3201C12.9008 14.9615 12.0992 14.9615 11.4333 15.3201L10.4107 15.8707M10.4107 15.8707L5.75 18.3803M22.25 19.9957C22.25 21.2383 21.2426 22.2457 20 22.2457H5C3.75736 22.2457 2.75 21.2383 2.75 19.9957L2.75 9.33961C2.75 8.51187 3.20448 7.75098 3.93328 7.35855L11.4333 3.32009C12.0992 2.9615 12.9008 2.9615 13.5667 3.32009L21.0667 7.35855C21.7955 7.75098 22.25 8.51187 22.25 9.33961V19.9957Z"
+                                                    stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg>
+                                            <a href="mailto:info@hospital.com"
+                                                class="text-color text-sm">info@hospital.com</a>
+                                        </div>
+                                    </div>
+                                    <div class="border-color"></div>
+                                    <div class="mt-4 ">
+                                        <a href="#"
+                                            class="text-primary font-medium flex justify-center items-center gap-2 duration-300">
+                                            <p>عرض إعلانات أخري</p>
+                                            <i class="fa-solid fa-arrow-left"></i>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="concept-buttons flex flex-wrap justify-center items-center gap-4 mt-8 p-6">
+                                    <a href="#"
+                                        class="bg-contact text-white font-medium flex items-center gap-2 py-5 px-12 rounded-xl duration-300">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M9.7259 4.27161C10.7258 4.43919 11.6341 4.91146 12.3592 5.6351C13.0843 6.35873 13.5538 7.26518 13.7255 8.26304M9.87857 1C11.657 1.30088 13.279 2.14259 14.5689 3.42609C15.8589 4.7134 16.6985 6.33206 17 8.10688M15.6108 15.1681C15.6108 15.1681 14.6452 16.1164 14.4086 16.3944C14.0232 16.8058 13.569 17 12.9737 17C12.9164 17 12.8553 17 12.7981 16.9962C11.6646 16.9238 10.6113 16.482 9.82129 16.105C7.6612 15.0614 5.76445 13.5799 4.18827 11.7022C2.88687 10.1369 2.01673 8.6896 1.44045 7.13568C1.08552 6.18733 0.955763 5.44846 1.01301 4.75148C1.05117 4.30588 1.22291 3.93644 1.53967 3.62033L2.84107 2.32159C3.02808 2.14639 3.22653 2.05118 3.42117 2.05118C3.6616 2.05118 3.85624 2.1959 3.97836 2.31778C3.98218 2.32159 3.986 2.3254 3.98981 2.32921C4.22261 2.5463 4.44397 2.771 4.67677 3.01095C4.79508 3.13282 4.9172 3.2547 5.03933 3.38038L6.08121 4.42014C6.48575 4.82385 6.48575 5.19709 6.08121 5.60081C5.97053 5.71126 5.86367 5.82171 5.753 5.92835C5.43242 6.25589 5.68425 6.00457 5.35222 6.30164C5.34459 6.30926 5.33696 6.31307 5.33314 6.32068C5.00493 6.64823 5.06599 6.96815 5.13469 7.18524C5.1385 7.19667 5.14232 7.20809 5.14614 7.21952C5.4171 7.8746 5.79874 8.49159 6.37884 9.22666L6.38265 9.23047C7.43598 10.5254 8.54656 11.5347 9.77163 12.3078C9.9281 12.4069 10.0884 12.4868 10.241 12.563C10.3784 12.6316 10.5082 12.6963 10.6189 12.7649C10.6341 12.7725 10.6494 12.7839 10.6647 12.7915C10.7944 12.8563 10.9166 12.8867 11.0425 12.8867C11.3593 12.8867 11.5577 12.6887 11.6226 12.6239L12.3707 11.8774C12.5004 11.7479 12.7065 11.5918 12.9469 11.5918C13.1836 11.5918 13.3782 11.7403 13.4965 11.8698C13.5003 11.8736 13.5003 11.8736 13.5041 11.8774L15.607 13.976C16.0001 14.3644 15.6108 15.1681 15.6108 15.1681Z"
+                                                stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg>
+                                        <p class="text-xs ">إتصال</p>
+                                    </a>
+                                    <a href="#"
+                                        class="bg-whatsapp text-white font-medium flex items-center gap-2 py-5 px-12 rounded-xl duration-300">
+                                        <i class="fa-brands fa-whatsapp"></i>
+                                        <p class="text-xs ">واتساب</p>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Card Information -->
+                    <div class="concept-group bg-white h-fit border-color flex justify-center rounded-xl mt-12 p-5">
+                        <!-- Seller Information -->
+                        <div class="seller-info w-fit">
+                            <div class="location-map">
+                                <p class="text-color text-sm font-bold">الموقع على الخريطة</p>
+                            </div>
+                            <div class="map-container mt-4">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.793611748522!2d31.04443110567799!3d29.930583719731825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145854716a316c0f%3A0xaa429dc9eef040ae!2z2K3Yr9in2KbZgiDYo9mD2KrZiNio2LHYjCDZhdit2KfZgdi42Kkg2KfZhNis2YrYstip!5e0!3m2!1sar!2seg!4v1755519534351!5m2!1sar!2seg"
+                                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                    class="w-auto h-full"></iframe>
+
+                                <!-- Location-text -->
+                                <div class="location flex items-center gap-2 mt-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        class="lucide lucide-map-pin-icon lucide-map-pin text-primary bg-icon-details rounded-full p-1">
+                                        <path
+                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                </div>
+                                <div class="bg-card text-center rounded-lg p-5 mt-4">
+                                    <p class="text-sm font-semibold text-white">مشاهدة علي الخريطة</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slider For Clients -->
+            <section class="similar-properties my-16">
+                <div class="container relative px-6">
+                    <!-- Title and Description -->
+                    <div class="similar-properties mb-4" data-aos="fade-down">
+                        <h2 class="section-title text-3xl lg:text-4xl font-bold text-color">
+                            تقييمات الزوار
+                        </h2>
+                    </div>
+                    <!-- Swiper Similar shops -->
+                    <div class="clients" data-aos="fade-up">
+                        <div class="swiper " id="client-swiper">
+                            <div class="swiper-wrapper my-12">
+
+                                <div class="swiper-slide">
+                                    <div class="shops-card bg-white border-color w-full  p-5 rounded-2xl">
+                                        <div
+                                            class="client-photo w-32 h-auto flex  items-center gap-3 relative bottom-12 px-4">
+                                            <img src="imgs/client.jpg" alt="صوره العميل"
+                                                class="w-full h-auto rounded-full">
+                                            <div class="mt-10">
+                                                <div class="rate-client flex items-center justify-center gap-1 mb-3">
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                </div>
+                                                <p class="text-color text-center">سارة محمد</p>
+                                            </div>
+                                        </div>
+                                        <p class="text-subtitle text-sm">المحل متنوع وفيه كل حاجة تقريبًا، لكن
+                                            لاحظت
+                                            إن
+                                            بعض
+                                            الأسعار أغلى شوية من
+                                            السوق. العاملين محترمين جدًا وساعدوني في كل استفسار</p>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="shops-card bg-white border-color w-full  p-5 rounded-2xl">
+                                        <div
+                                            class="client-photo w-32 h-auto flex  items-center gap-3 relative bottom-12 px-4">
+                                            <img src="imgs/client.jpg" alt="صوره العميل"
+                                                class="w-full h-auto rounded-full">
+                                            <div class="mt-10">
+                                                <div class="rate-client flex items-center justify-center gap-1 mb-3">
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                </div>
+                                                <p class="text-color text-center">سارة محمد</p>
+                                            </div>
+                                        </div>
+                                        <p class="text-subtitle text-sm">المحل متنوع وفيه كل حاجة تقريبًا، لكن
+                                            لاحظت
+                                            إن
+                                            بعض
+                                            الأسعار أغلى شوية من
+                                            السوق. العاملين محترمين جدًا وساعدوني في كل استفسار</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="shops-card bg-white border-color w-full  p-5 rounded-2xl">
+                                        <div
+                                            class="client-photo w-32 h-auto flex  items-center gap-3 relative bottom-12 px-4">
+                                            <img src="imgs/client.jpg" alt="صوره العميل"
+                                                class="w-full h-auto rounded-full">
+                                            <div class="mt-10">
+                                                <div class="rate-client flex items-center justify-center gap-1 mb-3">
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                </div>
+                                                <p class="text-color text-center">سارة محمد</p>
+                                            </div>
+                                        </div>
+                                        <p class="text-subtitle text-sm">المحل متنوع وفيه كل حاجة تقريبًا، لكن
+                                            لاحظت
+                                            إن
+                                            بعض
+                                            الأسعار أغلى شوية من
+                                            السوق. العاملين محترمين جدًا وساعدوني في كل استفسار</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="shops-card bg-white border-color w-full  p-5 rounded-2xl">
+                                        <div
+                                            class="client-photo w-32 h-auto flex  items-center gap-3 relative bottom-12 px-4">
+                                            <img src="imgs/client.jpg" alt="صوره العميل"
+                                                class="w-full h-auto rounded-full">
+                                            <div class="mt-10">
+                                                <div class="rate-client flex items-center justify-center gap-1 mb-3">
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                </div>
+                                                <p class="text-color text-center">سارة محمد</p>
+                                            </div>
+                                        </div>
+                                        <p class="text-subtitle text-sm">المحل متنوع وفيه كل حاجة تقريبًا، لكن
+                                            لاحظت
+                                            إن
+                                            بعض
+                                            الأسعار أغلى شوية من
+                                            السوق. العاملين محترمين جدًا وساعدوني في كل استفسار</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="shops-card bg-white border-color w-full  p-5 rounded-2xl">
+                                        <div
+                                            class="client-photo w-32 h-auto flex  items-center gap-3 relative bottom-12 px-4">
+                                            <img src="imgs/client.jpg" alt="صوره العميل"
+                                                class="w-full h-auto rounded-full">
+                                            <div class="mt-10">
+                                                <div class="rate-client flex items-center justify-center gap-1 mb-3">
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                </div>
+                                                <p class="text-color text-center">سارة محمد</p>
+                                            </div>
+                                        </div>
+                                        <p class="text-subtitle text-sm">المحل متنوع وفيه كل حاجة تقريبًا، لكن
+                                            لاحظت
+                                            إن
+                                            بعض
+                                            الأسعار أغلى شوية من
+                                            السوق. العاملين محترمين جدًا وساعدوني في كل استفسار</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="shops-card bg-white border-color w-full  p-5 rounded-2xl">
+                                        <div
+                                            class="client-photo w-32 h-auto flex  items-center gap-3 relative bottom-12 px-4">
+                                            <img src="imgs/client.jpg" alt="صوره العميل"
+                                                class="w-full h-auto rounded-full">
+                                            <div class="mt-10">
+                                                <div class="rate-client flex items-center justify-center gap-1 mb-3">
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                    <i class="fa-solid fa-star rate-color"></i>
+                                                </div>
+                                                <p class="text-color text-center">سارة محمد</p>
+                                            </div>
+                                        </div>
+                                        <p class="text-subtitle text-sm">المحل متنوع وفيه كل حاجة تقريبًا، لكن
+                                            لاحظت
+                                            إن
+                                            بعض
+                                            الأسعار أغلى شوية من
+                                            السوق. العاملين محترمين جدًا وساعدوني في كل استفسار</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+            <!-- Similar Properties -->
+            <section class=" similar-properties my-16" data-aos="fade-up">
+                <div class="container relative px-6">
+                    <!-- Title and Description -->
+                    <div class="similar-properties mb-4">
+                        <h2 class="section-title text-3xl lg:text-4xl font-bold text-color">
+                            محلات مشابهة
+                        </h2>
+                    </div>
+                    <!-- Swiper Similar Services -->
+                    <div class="similar-services">
+                        <div class="swiper" id="similar-services-swiper">
+                            <div class="swiper-wrapper my-12">
+                                <div class="swiper-slide relative">
+                                    <div class="shops-card bg-white pt-4 shops-shadow rounded-2xl">
+                                        <div class="photo relative px-4">
+                                            <img src="https://cdn.al-ain.com/lg/images/2018/3/29/121-183332-21-exciting-restaurants-world-18.jpeg"
+                                                alt="محلات وخدمات اعلي تقييمًا"
+                                                class="w-full h-auto rounded-2xl object-cover">
+                                            <div
+                                                class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                                مطعم
+                                            </div>
+                                        </div>
+                                        <div class="special-details px-4 mt-4">
+                                            <p class="special-title">مطعم لقمة هنية</p>
+                                            <div class="build-location">
+                                                <div class="land-area mt-3">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="22"
+                                                        viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                        class="lucide lucide-map-pin-icon lucide-map-pin">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                                </div>
+                                                <div class="rate flex mt-3 gap-2 items-center">
+                                                    <div class="rate-stars flex gap-1 items-center">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1 text-primary"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                    </div>
+                                                    <p class="text-subtitle">(4.2)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class=" call-btns flex items-center w-full mt-4">
+                                            <div class="special-whatsapp">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <i class="fab fa-whatsapp text-primary text-xl"></i>
+                                                    <p>واتساب</p>
+                                                </a>
+                                            </div>
+                                            <div class="special-call">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                        class="text-primary" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.7259 5.0055C10.7258 5.17308 11.6341 5.64534 12.3592 6.36898C13.0843 7.09262 13.5538 7.99907 13.7255 8.99693M9.87857 1.73389C11.657 2.03477 13.279 2.87647 14.5689 4.15998C15.8589 5.44729 16.6985 7.06595 17 8.84077M15.6108 15.9019C15.6108 15.9019 14.6452 16.8503 14.4086 17.1283C14.0232 17.5396 13.569 17.7339 12.9737 17.7339C12.9164 17.7339 12.8553 17.7339 12.7981 17.7301C11.6646 17.6577 10.6113 17.2159 9.82129 16.8389C7.6612 15.7953 5.76445 14.3137 4.18827 12.4361C2.88687 10.8708 2.01673 9.42348 1.44045 7.86957C1.08552 6.92122 0.955763 6.18235 1.01301 5.48537C1.05117 5.03976 1.22291 4.67033 1.53967 4.35421L2.84107 3.05547C3.02808 2.88028 3.22653 2.78506 3.42117 2.78506C3.6616 2.78506 3.85624 2.92979 3.97836 3.05167C3.98218 3.05547 3.986 3.05928 3.98981 3.06309C4.22261 3.28018 4.44397 3.50489 4.67677 3.74483C4.79508 3.86671 4.9172 3.98859 5.03933 4.11427L6.08121 5.15402C6.48575 5.55774 6.48575 5.93098 6.08121 6.33469C5.97053 6.44514 5.86367 6.55559 5.753 6.66223C5.43242 6.98977 5.68425 6.73846 5.35222 7.03553C5.34459 7.04315 5.33696 7.04695 5.33314 7.05457C5.00493 7.38211 5.06599 7.70204 5.13469 7.91913C5.1385 7.93055 5.14232 7.94198 5.14614 7.9534C5.4171 8.60849 5.79874 9.22548 6.37884 9.96054L6.38265 9.96435C7.43598 11.2593 8.54656 12.2686 9.77163 13.0417C9.9281 13.1407 10.0884 13.2207 10.241 13.2969C10.3784 13.3654 10.5082 13.4302 10.6189 13.4987C10.6341 13.5064 10.6494 13.5178 10.6647 13.5254C10.7944 13.5902 10.9166 13.6206 11.0425 13.6206C11.3593 13.6206 11.5577 13.4226 11.6226 13.3578L12.3707 12.6113C12.5004 12.4818 12.7065 12.3256 12.9469 12.3256C13.1836 12.3256 13.3782 12.4742 13.4965 12.6037C13.5003 12.6075 13.5003 12.6075 13.5041 12.6113L15.607 14.7098C16.0001 15.0983 15.6108 15.9019 15.6108 15.9019Z"
+                                                            stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+                                                    <p>اتصل بنا</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide relative">
+                                    <div class="shops-card bg-white pt-4 shops-shadow rounded-2xl">
+                                        <div class="photo relative px-4">
+                                            <img src="https://cdn.al-ain.com/lg/images/2018/3/29/121-183332-21-exciting-restaurants-world-18.jpeg"
+                                                alt="محلات وخدمات اعلي تقييمًا"
+                                                class="w-full h-auto rounded-2xl object-cover">
+                                            <div
+                                                class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                                مطعم
+                                            </div>
+                                        </div>
+                                        <div class="special-details px-4 mt-4">
+                                            <p class="special-title">مطعم لقمة هنية</p>
+                                            <div class="build-location">
+                                                <div class="land-area mt-3">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="22"
+                                                        viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                        class="lucide lucide-map-pin-icon lucide-map-pin">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                                </div>
+                                                <div class="rate flex mt-3 gap-2 items-center">
+                                                    <div class="rate-stars flex gap-1 items-center">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1 text-primary"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                    </div>
+                                                    <p class="text-subtitle">(4.2)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class=" call-btns flex items-center w-full mt-4">
+                                            <div class="special-whatsapp">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <i class="fab fa-whatsapp text-primary text-xl"></i>
+                                                    <p>واتساب</p>
+                                                </a>
+                                            </div>
+                                            <div class="special-call">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                        class="text-primary" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.7259 5.0055C10.7258 5.17308 11.6341 5.64534 12.3592 6.36898C13.0843 7.09262 13.5538 7.99907 13.7255 8.99693M9.87857 1.73389C11.657 2.03477 13.279 2.87647 14.5689 4.15998C15.8589 5.44729 16.6985 7.06595 17 8.84077M15.6108 15.9019C15.6108 15.9019 14.6452 16.8503 14.4086 17.1283C14.0232 17.5396 13.569 17.7339 12.9737 17.7339C12.9164 17.7339 12.8553 17.7339 12.7981 17.7301C11.6646 17.6577 10.6113 17.2159 9.82129 16.8389C7.6612 15.7953 5.76445 14.3137 4.18827 12.4361C2.88687 10.8708 2.01673 9.42348 1.44045 7.86957C1.08552 6.92122 0.955763 6.18235 1.01301 5.48537C1.05117 5.03976 1.22291 4.67033 1.53967 4.35421L2.84107 3.05547C3.02808 2.88028 3.22653 2.78506 3.42117 2.78506C3.6616 2.78506 3.85624 2.92979 3.97836 3.05167C3.98218 3.05547 3.986 3.05928 3.98981 3.06309C4.22261 3.28018 4.44397 3.50489 4.67677 3.74483C4.79508 3.86671 4.9172 3.98859 5.03933 4.11427L6.08121 5.15402C6.48575 5.55774 6.48575 5.93098 6.08121 6.33469C5.97053 6.44514 5.86367 6.55559 5.753 6.66223C5.43242 6.98977 5.68425 6.73846 5.35222 7.03553C5.34459 7.04315 5.33696 7.04695 5.33314 7.05457C5.00493 7.38211 5.06599 7.70204 5.13469 7.91913C5.1385 7.93055 5.14232 7.94198 5.14614 7.9534C5.4171 8.60849 5.79874 9.22548 6.37884 9.96054L6.38265 9.96435C7.43598 11.2593 8.54656 12.2686 9.77163 13.0417C9.9281 13.1407 10.0884 13.2207 10.241 13.2969C10.3784 13.3654 10.5082 13.4302 10.6189 13.4987C10.6341 13.5064 10.6494 13.5178 10.6647 13.5254C10.7944 13.5902 10.9166 13.6206 11.0425 13.6206C11.3593 13.6206 11.5577 13.4226 11.6226 13.3578L12.3707 12.6113C12.5004 12.4818 12.7065 12.3256 12.9469 12.3256C13.1836 12.3256 13.3782 12.4742 13.4965 12.6037C13.5003 12.6075 13.5003 12.6075 13.5041 12.6113L15.607 14.7098C16.0001 15.0983 15.6108 15.9019 15.6108 15.9019Z"
+                                                            stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+                                                    <p>اتصل بنا</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide relative">
+                                    <div class="shops-card bg-white pt-4 shops-shadow rounded-2xl">
+                                        <div class="photo relative px-4">
+                                            <img src="https://cdn.al-ain.com/lg/images/2018/3/29/121-183332-21-exciting-restaurants-world-18.jpeg"
+                                                alt="محلات وخدمات اعلي تقييمًا"
+                                                class="w-full h-auto rounded-2xl object-cover">
+                                            <div
+                                                class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                                مطعم
+                                            </div>
+                                        </div>
+                                        <div class="special-details px-4 mt-4">
+                                            <p class="special-title">مطعم لقمة هنية</p>
+                                            <div class="build-location">
+                                                <div class="land-area mt-3">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="22"
+                                                        viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                        class="lucide lucide-map-pin-icon lucide-map-pin">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                                </div>
+                                                <div class="rate flex mt-3 gap-2 items-center">
+                                                    <div class="rate-stars flex gap-1 items-center">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1 text-primary"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                    </div>
+                                                    <p class="text-subtitle">(4.2)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class=" call-btns flex items-center w-full mt-4">
+                                            <div class="special-whatsapp">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <i class="fab fa-whatsapp text-primary text-xl"></i>
+                                                    <p>واتساب</p>
+                                                </a>
+                                            </div>
+                                            <div class="special-call">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                        class="text-primary" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.7259 5.0055C10.7258 5.17308 11.6341 5.64534 12.3592 6.36898C13.0843 7.09262 13.5538 7.99907 13.7255 8.99693M9.87857 1.73389C11.657 2.03477 13.279 2.87647 14.5689 4.15998C15.8589 5.44729 16.6985 7.06595 17 8.84077M15.6108 15.9019C15.6108 15.9019 14.6452 16.8503 14.4086 17.1283C14.0232 17.5396 13.569 17.7339 12.9737 17.7339C12.9164 17.7339 12.8553 17.7339 12.7981 17.7301C11.6646 17.6577 10.6113 17.2159 9.82129 16.8389C7.6612 15.7953 5.76445 14.3137 4.18827 12.4361C2.88687 10.8708 2.01673 9.42348 1.44045 7.86957C1.08552 6.92122 0.955763 6.18235 1.01301 5.48537C1.05117 5.03976 1.22291 4.67033 1.53967 4.35421L2.84107 3.05547C3.02808 2.88028 3.22653 2.78506 3.42117 2.78506C3.6616 2.78506 3.85624 2.92979 3.97836 3.05167C3.98218 3.05547 3.986 3.05928 3.98981 3.06309C4.22261 3.28018 4.44397 3.50489 4.67677 3.74483C4.79508 3.86671 4.9172 3.98859 5.03933 4.11427L6.08121 5.15402C6.48575 5.55774 6.48575 5.93098 6.08121 6.33469C5.97053 6.44514 5.86367 6.55559 5.753 6.66223C5.43242 6.98977 5.68425 6.73846 5.35222 7.03553C5.34459 6.30926 5.33696 6.31307 5.33314 6.32068C5.00493 6.64823 5.06599 6.96815 5.13469 7.18524C5.1385 7.19667 5.14232 7.20809 5.14614 7.21952C5.4171 7.8746 5.79874 8.49159 6.37884 9.22666L6.38265 9.23047C7.43598 10.5254 8.54656 11.5347 9.77163 12.3078C9.9281 12.4069 10.0884 12.4868 10.241 12.563C10.3784 12.6316 10.5082 12.6963 10.6189 12.7649C10.6341 12.7725 10.6494 12.7839 10.6647 12.7915C10.7944 12.8563 10.9166 12.8867 11.0425 12.8867C11.3593 12.8867 11.5577 12.6887 11.6226 12.6239L12.3707 11.8774C12.5004 11.7479 12.7065 11.5918 12.9469 11.5918C13.1836 11.5918 13.3782 11.7403 13.4965 11.8698C13.5003 11.8736 13.5003 11.8736 13.5041 11.8774L15.607 13.976C16.0001 14.3644 15.6108 15.1681 15.6108 15.1681Z"
+                                                            stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+                                                    <p>اتصل بنا</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide relative">
+                                    <div class="shops-card bg-white pt-4 shops-shadow rounded-2xl">
+                                        <div class="photo relative px-4">
+                                            <img src="https://cdn.al-ain.com/lg/images/2018/3/29/121-183332-21-exciting-restaurants-world-18.jpeg"
+                                                alt="محلات وخدمات اعلي تقييمًا"
+                                                class="w-full h-auto rounded-2xl object-cover">
+                                            <div
+                                                class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                                مطعم
+                                            </div>
+                                        </div>
+                                        <div class="special-details px-4 mt-4">
+                                            <p class="special-title">مطعم لقمة هنية</p>
+                                            <div class="build-location">
+                                                <div class="land-area mt-3">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="22"
+                                                        viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                        class="lucide lucide-map-pin-icon lucide-map-pin">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                                </div>
+                                                <div class="rate flex mt-3 gap-2 items-center">
+                                                    <div class="rate-stars flex gap-1 items-center">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1 text-primary"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                    </div>
+                                                    <p class="text-subtitle">(4.2)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="call-btns flex items-center w-full mt-4">
+                                            <div class="special-whatsapp">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <i class="fab fa-whatsapp text-primary text-xl"></i>
+                                                    <p>واتساب</p>
+                                                </a>
+                                            </div>
+                                            <div class="special-call">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                        class="text-primary" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.7259 5.0055C10.7258 5.17308 11.6341 5.64534 12.3592 6.36898C13.0843 7.09262 13.5538 7.99907 13.7255 8.99693M9.87857 1.73389C11.657 2.03477 13.279 2.87647 14.5689 4.15998C15.8589 5.44729 16.6985 7.06595 17 8.84077M15.6108 15.9019C15.6108 15.9019 14.6452 16.8503 14.4086 17.1283C14.0232 17.5396 13.569 17.7339 12.9737 17.7339C12.9164 17.7339 12.8553 17.7339 12.7981 17.7301C11.6646 17.6577 10.6113 17.2159 9.82129 16.8389C7.6612 15.7953 5.76445 14.3137 4.18827 12.4361C2.88687 10.8708 2.01673 9.42348 1.44045 7.86957C1.08552 6.92122 0.955763 6.18235 1.01301 5.48537C1.05117 5.03976 1.22291 4.67033 1.53967 4.35421L2.84107 3.05547C3.02808 2.88028 3.22653 2.78506 3.42117 2.78506C3.6616 2.78506 3.85624 2.92979 3.97836 3.05167C3.98218 3.05547 3.986 3.05928 3.98981 3.06309C4.22261 3.28018 4.44397 3.50489 4.67677 3.74483C4.79508 3.86671 4.9172 3.98859 5.03933 4.11427L6.08121 5.15402C6.48575 5.55774 6.48575 5.93098 6.08121 6.33469C5.97053 6.44514 5.86367 6.55559 5.753 6.66223C5.43242 6.98977 5.68425 6.73846 5.35222 7.03553C5.34459 7.04315 5.33696 7.04695 5.33314 7.05457C5.00493 7.38211 5.06599 7.70204 5.13469 7.91913C5.1385 7.93055 5.14232 7.94198 5.14614 7.9534C5.4171 8.60849 5.79874 9.22548 6.37884 9.96054L6.38265 9.96435C7.43598 11.2593 8.54656 12.2686 9.77163 13.0417C9.9281 13.1407 10.0884 13.2207 10.241 13.2969C10.3784 13.3654 10.5082 13.4302 10.6189 13.4987C10.6341 13.5064 10.6494 13.5178 10.6647 13.5254C10.7944 13.5902 10.9166 13.6206 11.0425 13.6206C11.3593 13.6206 11.5577 13.4226 11.6226 13.3578L12.3707 12.6113C12.5004 12.4818 12.7065 12.3256 12.9469 12.3256C13.1836 12.3256 13.3782 12.4742 13.4965 12.6037C13.5003 12.6075 13.5003 12.6075 13.5041 12.6113L15.607 14.7098C16.0001 15.0983 15.6108 15.9019 15.6108 15.9019Z"
+                                                            stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+                                                    <p>اتصل بنا</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide relative">
+                                    <div class="shops-card bg-white pt-4 shops-shadow rounded-2xl">
+                                        <div class="photo relative px-4">
+                                            <img src="https://cdn.al-ain.com/lg/images/2018/3/29/121-183332-21-exciting-restaurants-world-18.jpeg"
+                                                alt="محلات وخدمات اعلي تقييمًا"
+                                                class="w-full h-auto rounded-2xl object-cover">
+                                            <div
+                                                class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                                مطعم
+                                            </div>
+                                        </div>
+                                        <div class="special-details px-4 mt-4">
+                                            <p class="special-title">مطعم لقمة هنية</p>
+                                            <div class="build-location">
+                                                <div class="land-area mt-3">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="22"
+                                                        viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                        class="lucide lucide-map-pin-icon lucide-map-pin">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                                </div>
+                                                <div class="rate flex mt-3 gap-2 items-center">
+                                                    <div class="rate-stars flex gap-1 items-center">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1 text-primary"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                    </div>
+                                                    <p class="text-subtitle">(4.2)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="call-btns flex items-center w-full mt-4">
+                                            <div class="special-whatsapp">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <i class="fab fa-whatsapp text-primary text-xl"></i>
+                                                    <p>واتساب</p>
+                                                </a>
+                                            </div>
+                                            <div class="special-call">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                        class="text-primary" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.7259 5.0055C10.7258 5.17308 11.6341 5.64534 12.3592 6.36898C13.0843 7.09262 13.5538 7.99907 13.7255 8.99693M9.87857 1.73389C11.657 2.03477 13.279 2.87647 14.5689 4.15998C15.8589 5.44729 16.6985 7.06595 17 8.84077M15.6108 15.9019C15.6108 15.9019 14.6452 16.8503 14.4086 17.1283C14.0232 17.5396 13.569 17.7339 12.9737 17.7339C12.9164 17.7339 12.8553 17.7339 12.7981 17.7301C11.6646 17.6577 10.6113 17.2159 9.82129 16.8389C7.6612 15.7953 5.76445 14.3137 4.18827 12.4361C2.88687 10.8708 2.01673 9.42348 1.44045 7.86957C1.08552 6.92122 0.955763 6.18235 1.01301 5.48537C1.05117 5.03976 1.22291 4.67033 1.53967 4.35421L2.84107 3.05547C3.02808 2.88028 3.22653 2.78506 3.42117 2.78506C3.6616 2.78506 3.85624 2.92979 3.97836 3.05167C3.98218 3.05547 3.986 3.05928 3.98981 3.06309C4.22261 3.28018 4.44397 3.50489 4.67677 3.74483C4.79508 3.86671 4.9172 3.98859 5.03933 4.11427L6.08121 5.15402C6.48575 5.55774 6.48575 5.93098 6.08121 6.33469C5.97053 6.44514 5.86367 6.55559 5.753 6.66223C5.43242 6.98977 5.68425 6.73846 5.35222 7.03553C5.34459 7.04315 5.33696 7.04695 5.33314 7.05457C5.00493 7.38211 5.06599 7.70204 5.13469 7.91913C5.1385 7.93055 5.14232 7.94198 5.14614 7.9534C5.4171 8.60849 5.79874 9.22548 6.37884 9.96054L6.38265 9.96435C7.43598 11.2593 8.54656 12.2686 9.77163 13.0417C9.9281 13.1407 10.0884 13.2207 10.241 13.2969C10.3784 13.3654 10.5082 13.4302 10.6189 13.4987C10.6341 13.5064 10.6494 13.5178 10.6647 13.5254C10.7944 13.5902 10.9166 13.6206 11.0425 13.6206C11.3593 13.6206 11.5577 13.4226 11.6226 13.3578L12.3707 12.6113C12.5004 12.4818 12.7065 12.3256 12.9469 12.3256C13.1836 12.3256 13.3782 12.4742 13.4965 12.6037C13.5003 12.6075 13.5003 12.6075 13.5041 12.6113L15.607 14.7098C16.0001 15.0983 15.6108 15.9019 15.6108 15.9019Z"
+                                                            stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+                                                    <p>اتصل بنا</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide relative">
+                                    <div class="shops-card bg-white pt-4 shops-shadow rounded-2xl">
+                                        <div class="photo relative px-4">
+                                            <img src="https://cdn.al-ain.com/lg/images/2018/3/29/121-183332-21-exciting-restaurants-world-18.jpeg"
+                                                alt="محلات وخدمات اعلي تقييمًا"
+                                                class="w-full h-auto rounded-2xl object-cover">
+                                            <div
+                                                class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                                مطعم
+                                            </div>
+                                        </div>
+                                        <div class="special-details px-4 mt-4">
+                                            <p class="special-title">مطعم لقمة هنية</p>
+                                            <div class="build-location">
+                                                <div class="land-area mt-3">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="22"
+                                                        viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                        class="lucide lucide-map-pin-icon lucide-map-pin">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                                </div>
+                                                <div class="rate flex mt-3 gap-2 items-center">
+                                                    <div class="rate-stars flex gap-1 items-center">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1 text-primary"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                    </div>
+                                                    <p class="text-subtitle">(4.2)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="call-btns flex items-center w-full mt-4">
+                                            <div class="special-whatsapp">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <i class="fab fa-whatsapp text-primary text-xl"></i>
+                                                    <p>واتساب</p>
+                                                </a>
+                                            </div>
+                                            <div class="special-call">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                        class="text-primary" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.7259 5.0055C10.7258 5.17308 11.6341 5.64534 12.3592 6.36898C13.0843 7.09262 13.5538 7.99907 13.7255 8.99693M9.87857 1.73389C11.657 2.03477 13.279 2.87647 14.5689 4.15998C15.8589 5.44729 16.6985 7.06595 17 8.84077M15.6108 15.9019C15.6108 15.9019 14.6452 16.8503 14.4086 17.1283C14.0232 17.5396 13.569 17.7339 12.9737 17.7339C12.9164 17.7339 12.8553 17.7339 12.7981 17.7301C11.6646 17.6577 10.6113 17.2159 9.82129 16.8389C7.6612 15.7953 5.76445 14.3137 4.18827 12.4361C2.88687 10.8708 2.01673 9.42348 1.44045 7.86957C1.08552 6.92122 0.955763 6.18235 1.01301 5.48537C1.05117 5.03976 1.22291 4.67033 1.53967 4.35421L2.84107 3.05547C3.02808 2.88028 3.22653 2.78506 3.42117 2.78506C3.6616 2.78506 3.85624 2.92979 3.97836 3.05167C3.98218 3.05547 3.986 3.05928 3.98981 3.06309C4.22261 3.28018 4.44397 3.50489 4.67677 3.74483C4.79508 3.86671 4.9172 3.98859 5.03933 4.11427L6.08121 5.15402C6.48575 5.55774 6.48575 5.93098 6.08121 6.33469C5.97053 6.44514 5.86367 6.55559 5.753 6.66223C5.43242 6.98977 5.68425 6.73846 5.35222 7.03553C5.34459 7.04315 5.33696 7.04695 5.33314 7.05457C5.00493 7.38211 5.06599 7.70204 5.13469 7.91913C5.1385 7.93055 5.14232 7.94198 5.14614 7.9534C5.4171 8.60849 5.79874 9.22548 6.37884 9.96054L6.38265 9.96435C7.43598 11.2593 8.54656 12.2686 9.77163 13.0417C9.9281 13.1407 10.0884 13.2207 10.241 13.2969C10.3784 13.3654 10.5082 13.4302 10.6189 13.4987C10.6341 13.5064 10.6494 13.5178 10.6647 13.5254C10.7944 13.5902 10.9166 13.6206 11.0425 13.6206C11.3593 13.6206 11.5577 13.4226 11.6226 13.3578L12.3707 12.6113C12.5004 12.4818 12.7065 12.3256 12.9469 12.3256C13.1836 12.3256 13.3782 12.4742 13.4965 12.6037C13.5003 12.6075 13.5003 12.6075 13.5041 12.6113L15.607 14.7098C16.0001 15.0983 15.6108 15.9019 15.6108 15.9019Z"
+                                                            stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+                                                    <p>اتصل بنا</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide relative">
+                                    <div class="shops-card bg-white pt-4 shops-shadow rounded-2xl">
+                                        <div class="photo relative px-4">
+                                            <img src="https://cdn.al-ain.com/lg/images/2018/3/29/121-183332-21-exciting-restaurants-world-18.jpeg"
+                                                alt="محلات وخدمات اعلي تقييمًا"
+                                                class="w-full h-auto rounded-2xl object-cover">
+                                            <div
+                                                class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                                مطعم
+                                            </div>
+                                        </div>
+                                        <div class="special-details px-4 mt-4">
+                                            <p class="special-title">مطعم لقمة هنية</p>
+                                            <div class="build-location">
+                                                <div class="land-area mt-3">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="22"
+                                                        viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                        class="lucide lucide-map-pin-icon lucide-map-pin">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                    <p>سنتر الحي السابع – حدائق أكتوبر</p>
+                                                </div>
+                                                <div class="rate flex mt-3 gap-2 items-center">
+                                                    <div class="rate-stars flex gap-1 items-center">
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1 text-primary"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                        <div class="star">
+                                                            <i class="fa-solid fa-star p-1"></i>
+                                                        </div>
+                                                    </div>
+                                                    <p class="text-subtitle">(4.2)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="call-btns flex items-center w-full mt-4">
+                                            <div class="special-whatsapp">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <i class="fab fa-whatsapp text-primary text-xl"></i>
+                                                    <p>واتساب</p>
+                                                </a>
+                                            </div>
+                                            <div class="special-call">
+                                                <a href="#" class="flex items-center justify-center gap-3 p-4">
+                                                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none"
+                                                        class="text-primary" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.7259 5.0055C10.7258 5.17308 11.6341 5.64534 12.3592 6.36898C13.0843 7.09262 13.5538 7.99907 13.7255 8.99693M9.87857 1.73389C11.657 2.03477 13.279 2.87647 14.5689 4.15998C15.8589 5.44729 16.6985 7.06595 17 8.84077M15.6108 15.9019C15.6108 15.9019 14.6452 16.8503 14.4086 17.1283C14.0232 17.5396 13.569 17.7339 12.9737 17.7339C12.9164 17.7339 12.8553 17.7339 12.7981 17.7301C11.6646 17.6577 10.6113 17.2159 9.82129 16.8389C7.6612 15.7953 5.76445 14.3137 4.18827 12.4361C2.88687 10.8708 2.01673 9.42348 1.44045 7.86957C1.08552 6.92122 0.955763 6.18235 1.01301 5.48537C1.05117 5.03976 1.22291 4.67033 1.53967 4.35421L2.84107 3.05547C3.02808 2.88028 3.22653 2.78506 3.42117 2.78506C3.6616 2.78506 3.85624 2.92979 3.97836 3.05167C3.98218 3.05547 3.986 3.05928 3.98981 3.06309C4.22261 3.28018 4.44397 3.50489 4.67677 3.74483C4.79508 3.86671 4.9172 3.98859 5.03933 4.11427L6.08121 5.15402C6.48575 5.55774 6.48575 5.93098 6.08121 6.33469C5.97053 6.44514 5.86367 6.55559 5.753 6.66223C5.43242 6.98977 5.68425 6.73846 5.35222 7.03553C5.34459 7.04315 5.33696 7.04695 5.33314 7.05457C5.00493 7.38211 5.06599 7.70204 5.13469 7.91913C5.1385 7.93055 5.14232 7.94198 5.14614 7.9534C5.4171 8.60849 5.79874 9.22548 6.37884 9.96054L6.38265 9.96435C7.43598 11.2593 8.54656 12.2686 9.77163 13.0417C9.9281 13.1407 10.0884 13.2207 10.241 13.2969C10.3784 13.3654 10.5082 13.4302 10.6189 13.4987C10.6341 13.5064 10.6494 13.5178 10.6647 13.5254C10.7944 13.5902 10.9166 13.6206 11.0425 13.6206C11.3593 13.6206 11.5577 13.4226 11.6226 13.3578L12.3707 12.6113C12.5004 12.4818 12.7065 12.3256 12.9469 12.3256C13.1836 12.3256 13.3782 12.4742 13.4965 12.6037C13.5003 12.6075 13.5003 12.6075 13.5041 12.6113L15.607 14.7098C16.0001 15.0983 15.6108 15.9019 15.6108 15.9019Z"
+                                                            stroke="#3B910D" stroke-width="1.5" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+                                                    <p>اتصل بنا</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Navigation buttons -->
+                            <div class="swiper-shops-container ">
+                                <div
+                                    class=" swiper-button-prev mr-[-25px] lg:mr-[-25px] xl:mr-[-15px] shadow-navigation">
+                                </div>
+                                <div
+                                    class=" swiper-button-next ml-[-25px] md:ml-[-25px] lg:ml-[-25px] xl:ml-[-15px] shadow-navigation">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+            <!-- End Similar Properties Section -->
+        </div>
+
+        <!-- Start Footer -->
+        <footer class="relative overflow-hidden">
+            <div class="newsletter py-12 bg-linear">
+                <div class="container grid grid-cols-1 md:grid-cols-2 items-center px-5 lg:px-0">
+                    <p class="text-white font-bold text-2xl lg:text-3xl">اشترك في النشرة البريديه</p>
+                    <div class="email-form relative mt-8 md:mt-0">
+                        <div class="email-input rounded-lg bg-white py-5 px-3">
+                            <input type="email" required aria-describedby="email-input" name="email"
+                                placeholder="إدخال البريد الإلكتروني" id="email-input"
+                                class="text-gray-800 w-fit text-sm md:text-base outline-none p-3" />
+                        </div>
+                        <div class="absolute bottom-4 left-3 w-fit h-fit flex justify-center">
+                            <a href="#"
+                                class="w-fit bg-primary duration-300 text-white px-8 py-4 rounded-lg font-medium hover:bg-opacity-90 transition-all">
+                                <span id="send-to"> اشتراك </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute w-full bottom-0 left-0">
+                <div class="building-footer absolute left-0 bottom-0">
+                    <img src=" imgs/footer-buildings.png" alt="مباني الفوتر">
+                </div>
+            </div>
+            <div class="container mt-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10 px-5 md:px-0">
+                    <div class="footer-logo max-w-2xs">
+                        <div class="footer-text-logo space-y-4">
+                            <img src="imgs/oog-logo.png" alt="لوجو أكتوبر جاردنز">
+                            <p class="text-border">دليلك الشامل لكل ما تحتاجه داخل مدينة حدائق أكتوبر.</p>
+                        </div>
+                        <div class="social-icons flex items-center gap-4 mt-6">
+                            <a href="https://wa.me/01097578953" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                            <a href="https://facebook.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                            <a href="https://instagram.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-square-instagram"></i>
+                            </a>
+                            <a href="https://twitter.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-links space-y-8">
+                        <p class=" font-bold text-2xl">روابط سريعة</p>
+                        <ul class="links flex gap-12">
+                            <div class="weblinks space-y-4">
+                                <li><a href="about-city.html" class="footer-link">عن المدينة</a></li>
+                                <li><a href="real-state.html" class="footer-link">العقارات</a></li>
+                                <li><a href="shops.html" class="footer-link">المحلات</a></li>
+                                <li><a href="services.html" class="footer-link">الخدمات</a></li>
+                                <li><a href="companies.html" class="footer-link">الشركات</a></li>
+                                <li><a href="articles.html" class="footer-link">المقالات</a></li>
+                            </div>
+                            <div class="system-links space-y-4">
+                                <li><a href="privacy-policy.html" class="footer-link">سياسة الخصوصية</a></li>
+                                <li><a href="terms-conditions.html" class="footer-link">الشروط والأحكام</a></li>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="footer-location md:col-span-2 lg:col-span-1">
+                        <div class=" map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.793611748522!2d31.04443110567799!3d29.930583719731825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145854716a316c0f%3A0xaa429dc9eef040ae!2z2K3Yr9in2KbZgiDYo9mD2KrZiNio2LHYjCDZhdit2KfZgdi42Kkg2KfZhNis2YrYstip!5e0!3m2!1sar!2seg!4v1755519534351!5m2!1sar!2seg"
+                                width="100%" height="250" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="contact-us flex flex-wrap items-center gap-4 mt-6">
+                            <div class="email">
+                                <i class="fa-regular fa-envelope-open"></i>
+                                <a href="mailto:info@octobergardens.com"
+                                    class="text-xs md:text-sm">info@octobergardens.com</a>
+                            </div>
+                            <div class="phone">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+201001234567" class="text-xs md:text-sm">+20 100 123 4567</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-color mt-16 relative"></div>
+            <div class="container mt-8">
+                <div class="grid grid-cols-1 md:grid-cols-3  gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على فيسبوك</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على ويكيبيديا</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link ">صفحة حدائق أكتوبر على موقع هيئة المجتمعات
+                                العمرانية</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-color  mt-6 relative"></div>
+            <div class="container my-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li>جميع الحقوق
+                            محفوظة - 2025<a href="#" class="text-primary">October Gardens Guide</a>
+                        </li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a>تم التطوير بواسطة <a href="https://devolum.com/" target="_blank">ديفوليوم</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+
+        <!-- Mobile Menu -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="flex items-center justify-between">
+                    <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-12">
+                    <button class="sidebar-close" id="sidebar-close">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m18 6-12 12" />
+                            <path d="m6 6 12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="sidebar-content">
+                <nav class="sidebar-nav">
+                    <ul class="sidebar-links">
+                        <li><a href="index.html" class="sidebar-link">الرئيسية</a></li>
+                        <li><a href="about-city.html" class="sidebar-link">عن المدينة</a></li>
+                        <li><a href="real-state.html" class="sidebar-link">العقارات</a>
+                        </li>
+                        <li><a href="shops.html" class="sidebar-link">المحلات</a></li>
+                        <li><a href="services.html" class="sidebar-link">الخدمات</a></li>
+                        <li><a href="companies.html" class="sidebar-link">الشركات</a></li>
+                        <li><a href="articles.html" class="sidebar-link">المقالات</a></li>
+                        <li><a href="contact.html" class="sidebar-link">تواصل معنا</a></li>
+                    </ul>
+                </nav>
+                <div class="sidebar-actions">
+                    <div class="language-selector-mobile">
+                        <span class="language-title">اللغة</span>
+                        <div class="language-trigger-mobile" id="lang-trigger">
+                            <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="selected-flag">
+                            <span id="selected-lang">العربية</span>
+                            <i class="fas fa-chevron-down arrow" id="arrow"></i>
+                        </div>
+                        <div class="language-dropdown-mobile" id="lang-dropdown">
+                            <div class="language-option-mobile active" data-lang="ar">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                <span>العربية</span>
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="language-option-mobile" data-lang="en">
+                                <img src="imgs/En-flag.png" alt="English" class="flag">
+                                <span>English</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="w-full px-5">
+                    <a href="login.html" class="sidebar-login-btn duration-300">سجل الان</a>
+                </button>
+            </div>
+        </div>
+        <!-- End Mobile Menu -->
+    </div>
+
+    <!-- SCRIPTS -->
+    <!-- Tailwind Js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Fancybox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Js -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

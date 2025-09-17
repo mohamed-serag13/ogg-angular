@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" scroll="smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Swiper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Tailwind CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4/dist/tailwind.min.css" />
+    <!-- Fancybox JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+    <!--Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- AOS Animeation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="imgs/oog-logo.png" />
+    <title>October Gardens Guide</title>
+</head>
+
+<body>
+    <div class="main-devolum-content">
+        <!-- Hero Section -->
+        <div class="about-section ">
+            <!-- Navigation Bar -->
+            <nav class="navbar py-5">
+                <div class="nav-container container flex justify-between items-center px-5 xl:px-0">
+                    <div class="nav-logo flex items-center">
+                        <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-16 xl:w-28 lg:ml-6 xl:ml-12">
+
+                        <ul class="nav-links  hidden lg:flex text-xs lg:text-sm xl:text-base gap-6 font-medium ">
+                            <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                            <li><a href="about-city.html" class="nav-link">عن المدينة</a></li>
+                            <li><a href="real-state.html" class="nav-link">العقارات</a></li>
+                            <li><a href="shops.html" class="nav-link">المحلات</a></li>
+                            <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                            <li><a href="companies.html" class="nav-link">الشركات</a></li>
+                            <li><a href="articles.html" class="nav-link">المقالات</a></li>
+                            <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-toggle flex lg:hidden items-center space-x-4" id="menu-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-align-justify-icon lucide-align-justify">
+                            <path d="M3 12h18" />
+                            <path d="M3 18h18" />
+                            <path d="M3 6h18" />
+                        </svg>
+                    </div>
+
+                    <div class="nav-actions hidden lg:flex items-center gap-3">
+                        <div class="language-selector-mobile">
+                            <div class="language-trigger-mobile" id="navbar-lang-trigger">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="navbar-selected-flag">
+                                <span id="navbar-selected-lang">العربية</span>
+                                <i class="fas fa-chevron-down arrow" id="navbar-arrow"></i>
+                            </div>
+                            <div class="language-dropdown-mobile" id="navbar-lang-dropdown">
+                                <div class="language-option-mobile active" data-lang="ar">
+                                    <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                    <span>العربية</span>
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="language-option-mobile" data-lang="en">
+                                    <img src="imgs/En-flag.png" alt="English" class="flag">
+                                    <span>English</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Login Button -->
+                        <a href="login.html" class="login-btn font-bold text-xs xl:text-sm duration-300">سجل الان</a>
+                    </div>
+                </div>
+            </nav>
+            <section class="relative flex items-center bg-section h-52">
+                <div class="container relative z-10 px-5 xl:px-0">
+                    <div class="grid grid-cols-2 items-center">
+                        <h1 class=" text-lg md:text-2xl font-bold w-fit text-color" data-aos="fade-down">المقالات</h1>
+                        <div class="breadcrumb text-end flex flex-wrap justify-end items-center gap-3"
+                            data-aos="fade-up">
+                            <a href="index.html" class="main-link text-color">الرئيسية</a>
+                            <i class="fa-solid fa-arrow-left text-color"></i>
+                            <p class="about-link text-primary text-xs lg:text-base">المقالات</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute w-full bottom-0 left-0">
+                    <div class="building-footer absolute right-0 bottom-0">
+                        <img src="imgs/building-section.png" alt="مباني السيكشن">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="container px-5 xl:px-0 my-16" data-aos="zoom-in">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="article-card shops-shadow rounded-2xl">
+                    <div class="shops-card bg-white">
+                        <div class="photo relative">
+                            <img src="imgs/people-checking-bankbook.jpg" alt="محلات وخدمات اعلي تقييمًا"
+                                class="w-full h-auto rounded-t-2xl object-cover">
+                            <div class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                1 أغسطس 2025
+                            </div>
+                        </div>
+                        <div class="special-details p-4">
+                            <div class="build-location">
+                                <div class="land-area mt-3">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M6.96436 16.9643H2.96435C1.85978 16.9643 0.964348 16.0689 0.964355 14.9643L0.964433 2.96434C0.96444 1.85978 1.85987 0.964355 2.96443 0.964355H11.9647C13.0692 0.964355 13.9647 1.85979 13.9647 2.96436V6.96435M4.46467 4.96435H10.4647M4.46467 7.96435H10.4647M4.46467 10.9644H7.46467M9.96452 14.2069L14.2072 9.96424L17.0356 12.7927L12.7929 17.0353H9.96452V14.2069Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                    <p>أ/ محمد عبد الله – محامي</p>
+                                </div>
+                            </div>
+                            <div class="special-description mt-4">
+                                <p class="special-title">خطوات تسجيل شقة في الشهر العقاري</p>
+                                <p class="text-subtitle">كتير بيشتروا شقق من غير ما يسجلوها رسميًا. المقال ده
+                                    هيشرح لك إزاي تضمن حقك
+                                    وتوثق العقد بشكل قانوني...</p>
+                            </div>
+                            <div class="read-more flex items-center gap-1 text-primary mt-4">
+                                <a href="articles-description.html">اقرأ المزيد</a>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 7L6 12L11 17M17 7L12 12L17 17" stroke="#3B910D" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="article-card shops-shadow rounded-2xl">
+                    <div class="shops-card bg-white">
+                        <div class="photo relative">
+                            <img src="imgs/people-checking-bankbook.jpg" alt="محلات وخدمات اعلي تقييمًا"
+                                class="w-full h-auto rounded-t-2xl object-cover">
+                            <div class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                1 أغسطس 2025
+                            </div>
+                        </div>
+                        <div class="special-details p-4">
+                            <div class="build-location">
+                                <div class="land-area mt-3">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M6.96436 16.9643H2.96435C1.85978 16.9643 0.964348 16.0689 0.964355 14.9643L0.964433 2.96434C0.96444 1.85978 1.85987 0.964355 2.96443 0.964355H11.9647C13.0692 0.964355 13.9647 1.85979 13.9647 2.96436V6.96435M4.46467 4.96435H10.4647M4.46467 7.96435H10.4647M4.46467 10.9644H7.46467M9.96452 14.2069L14.2072 9.96424L17.0356 12.7927L12.7929 17.0353H9.96452V14.2069Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                    <p>أ/ محمد عبد الله – محامي</p>
+                                </div>
+                            </div>
+                            <div class="special-description mt-4">
+                                <p class="special-title">خطوات تسجيل شقة في الشهر العقاري</p>
+                                <p class="text-subtitle">كتير بيشتروا شقق من غير ما يسجلوها رسميًا. المقال ده
+                                    هيشرح لك إزاي تضمن حقك
+                                    وتوثق العقد بشكل قانوني...</p>
+                            </div>
+                            <div class="read-more flex items-center gap-1 text-primary mt-4">
+                                <a href="articles-description.html">اقرأ المزيد</a>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 7L6 12L11 17M17 7L12 12L17 17" stroke="#3B910D" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="article-card shops-shadow rounded-2xl">
+                    <div class="shops-card bg-white">
+                        <div class="photo relative">
+                            <img src="imgs/people-checking-bankbook.jpg" alt="محلات وخدمات اعلي تقييمًا"
+                                class="w-full h-auto rounded-t-2xl object-cover">
+                            <div class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                1 أغسطس 2025
+                            </div>
+                        </div>
+                        <div class="special-details p-4">
+                            <div class="build-location">
+                                <div class="land-area mt-3">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M6.96436 16.9643H2.96435C1.85978 16.9643 0.964348 16.0689 0.964355 14.9643L0.964433 2.96434C0.96444 1.85978 1.85987 0.964355 2.96443 0.964355H11.9647C13.0692 0.964355 13.9647 1.85979 13.9647 2.96436V6.96435M4.46467 4.96435H10.4647M4.46467 7.96435H10.4647M4.46467 10.9644H7.46467M9.96452 14.2069L14.2072 9.96424L17.0356 12.7927L12.7929 17.0353H9.96452V14.2069Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                    <p>أ/ محمد عبد الله – محامي</p>
+                                </div>
+                            </div>
+                            <div class="special-description mt-4">
+                                <p class="special-title">خطوات تسجيل شقة في الشهر العقاري</p>
+                                <p class="text-subtitle">كتير بيشتروا شقق من غير ما يسجلوها رسميًا. المقال ده
+                                    هيشرح لك إزاي تضمن حقك
+                                    وتوثق العقد بشكل قانوني...</p>
+                            </div>
+                            <div class="read-more flex items-center gap-1 text-primary mt-4">
+                                <a href="articles-description.html">اقرأ المزيد</a>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 7L6 12L11 17M17 7L12 12L17 17" stroke="#3B910D" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="article-card shops-shadow rounded-2xl">
+                    <div class="shops-card bg-white">
+                        <div class="photo relative">
+                            <img src="imgs/people-checking-bankbook.jpg" alt="محلات وخدمات اعلي تقييمًا"
+                                class="w-full h-auto rounded-t-2xl object-cover">
+                            <div class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                1 أغسطس 2025
+                            </div>
+                        </div>
+                        <div class="special-details p-4">
+                            <div class="build-location">
+                                <div class="land-area mt-3">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M6.96436 16.9643H2.96435C1.85978 16.9643 0.964348 16.0689 0.964355 14.9643L0.964433 2.96434C0.96444 1.85978 1.85987 0.964355 2.96443 0.964355H11.9647C13.0692 0.964355 13.9647 1.85979 13.9647 2.96436V6.96435M4.46467 4.96435H10.4647M4.46467 7.96435H10.4647M4.46467 10.9644H7.46467M9.96452 14.2069L14.2072 9.96424L17.0356 12.7927L12.7929 17.0353H9.96452V14.2069Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                    <p>أ/ محمد عبد الله – محامي</p>
+                                </div>
+                            </div>
+                            <div class="special-description mt-4">
+                                <p class="special-title">خطوات تسجيل شقة في الشهر العقاري</p>
+                                <p class="text-subtitle">كتير بيشتروا شقق من غير ما يسجلوها رسميًا. المقال ده
+                                    هيشرح لك إزاي تضمن حقك
+                                    وتوثق العقد بشكل قانوني...</p>
+                            </div>
+                            <div class="read-more flex items-center gap-1 text-primary mt-4">
+                                <a href="articles-description.html">اقرأ المزيد</a>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 7L6 12L11 17M17 7L12 12L17 17" stroke="#3B910D" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="article-card shops-shadow rounded-2xl">
+                    <div class="shops-card bg-white">
+                        <div class="photo relative">
+                            <img src="imgs/people-checking-bankbook.jpg" alt="محلات وخدمات اعلي تقييمًا"
+                                class="w-full h-auto rounded-t-2xl object-cover">
+                            <div class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                1 أغسطس 2025
+                            </div>
+                        </div>
+                        <div class="special-details p-4">
+                            <div class="build-location">
+                                <div class="land-area mt-3">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M6.96436 16.9643H2.96435C1.85978 16.9643 0.964348 16.0689 0.964355 14.9643L0.964433 2.96434C0.96444 1.85978 1.85987 0.964355 2.96443 0.964355H11.9647C13.0692 0.964355 13.9647 1.85979 13.9647 2.96436V6.96435M4.46467 4.96435H10.4647M4.46467 7.96435H10.4647M4.46467 10.9644H7.46467M9.96452 14.2069L14.2072 9.96424L17.0356 12.7927L12.7929 17.0353H9.96452V14.2069Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                    <p>أ/ محمد عبد الله – محامي</p>
+                                </div>
+                            </div>
+                            <div class="special-description mt-4">
+                                <p class="special-title">خطوات تسجيل شقة في الشهر العقاري</p>
+                                <p class="text-subtitle">كتير بيشتروا شقق من غير ما يسجلوها رسميًا. المقال ده
+                                    هيشرح لك إزاي تضمن حقك
+                                    وتوثق العقد بشكل قانوني...</p>
+                            </div>
+                            <div class="read-more flex items-center gap-1 text-primary mt-4">
+                                <a href="articles-description.html">اقرأ المزيد</a>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 7L6 12L11 17M17 7L12 12L17 17" stroke="#3B910D" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="article-card shops-shadow rounded-2xl">
+                    <div class="shops-card bg-white">
+                        <div class="photo relative">
+                            <img src="imgs/people-checking-bankbook.jpg" alt="محلات وخدمات اعلي تقييمًا"
+                                class="w-full h-auto rounded-t-2xl object-cover">
+                            <div class="restaurant bg-primary text-white px-3 py-2 rounded-lg absolute top-4 right-7">
+                                1 أغسطس 2025
+                            </div>
+                        </div>
+                        <div class="special-details p-4">
+                            <div class="build-location">
+                                <div class="land-area mt-3">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M6.96436 16.9643H2.96435C1.85978 16.9643 0.964348 16.0689 0.964355 14.9643L0.964433 2.96434C0.96444 1.85978 1.85987 0.964355 2.96443 0.964355H11.9647C13.0692 0.964355 13.9647 1.85979 13.9647 2.96436V6.96435M4.46467 4.96435H10.4647M4.46467 7.96435H10.4647M4.46467 10.9644H7.46467M9.96452 14.2069L14.2072 9.96424L17.0356 12.7927L12.7929 17.0353H9.96452V14.2069Z"
+                                            stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                    <p>أ/ محمد عبد الله – محامي</p>
+                                </div>
+                            </div>
+                            <div class="special-description mt-4">
+                                <p class="special-title">خطوات تسجيل شقة في الشهر العقاري</p>
+                                <p class="text-subtitle">كتير بيشتروا شقق من غير ما يسجلوها رسميًا. المقال ده
+                                    هيشرح لك إزاي تضمن حقك
+                                    وتوثق العقد بشكل قانوني...</p>
+                            </div>
+                            <div class="read-more flex items-center gap-1 text-primary mt-4">
+                                <a href="articles-description.html">اقرأ المزيد</a>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 7L6 12L11 17M17 7L12 12L17 17" stroke="#3B910D" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="properties-navigation flex justify-center items-center gap-4 mt-8">
+                <div class="properties-prev">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+                <div class="pagination-number text-base " data-slide="0">
+                    <p>1</p>
+                </div>
+                <div class="pagination-number text-base" data-slide="1">
+                    <p>2</p>
+                </div>
+                <div class="pagination-number text-base" data-slide="2">
+                    <p>3</p>
+                </div>
+                <div class="properties-next">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Start Footer -->
+        <footer class="relative overflow-hidden">
+            <div class="newsletter py-12 bg-linear">
+                <div class="container grid grid-cols-1 md:grid-cols-2 items-center px-5 lg:px-0">
+                    <p class="text-white font-bold text-2xl lg:text-3xl">اشترك في النشرة البريديه</p>
+                    <div class="email-form relative mt-8 md:mt-0">
+                        <div class="email-input rounded-lg bg-white py-5 px-3">
+                            <input type="email" required aria-describedby="email-input" name="email"
+                                placeholder="إدخال البريد الإلكتروني" id="email-input"
+                                class="text-gray-800 w-fit text-sm md:text-base outline-none p-3" />
+                        </div>
+                        <div class="absolute bottom-4 left-3 w-fit h-fit flex justify-center">
+                            <a href="#"
+                                class="w-fit bg-primary duration-300 text-white px-8 py-4 rounded-lg font-medium hover:bg-opacity-90 transition-all">
+                                <span id="send-to"> اشتراك </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute w-full bottom-0 left-0">
+                <div class="building-footer absolute left-0 bottom-0">
+                    <img src=" imgs/footer-buildings.png" alt="مباني الفوتر">
+                </div>
+            </div>
+            <div class="container mt-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10 px-5 md:px-0">
+                    <div class="footer-logo max-w-2xs">
+                        <div class="footer-text-logo space-y-4">
+                            <img src="imgs/oog-logo.png" alt="لوجو أكتوبر جاردنز">
+                            <p class="text-border">دليلك الشامل لكل ما تحتاجه داخل مدينة حدائق أكتوبر.</p>
+                        </div>
+                        <div class="social-icons flex items-center gap-4 mt-6">
+                            <a href="https://wa.me/01097578953" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                            <a href="https://facebook.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                            <a href="https://instagram.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-square-instagram"></i>
+                            </a>
+                            <a href="https://twitter.com/yourpage" class="icon duration-300" target="_blank">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-links space-y-8">
+                        <p class=" font-bold text-2xl">روابط سريعة</p>
+                        <ul class="links flex gap-12">
+                            <div class="weblinks space-y-4">
+                                <li><a href="about-city.html" class="footer-link">عن المدينة</a></li>
+                                <li><a href="real-state.html" class="footer-link">العقارات</a></li>
+                                <li><a href="shops.html" class="footer-link">المحلات</a></li>
+                                <li><a href="services.html" class="footer-link">الخدمات</a></li>
+                                <li><a href="companies.html" class="footer-link">الشركات</a></li>
+                                <li><a href="articles.html" class="footer-link">المقالات</a></li>
+                            </div>
+                            <div class="system-links space-y-4">
+                                <li><a href="privacy-policy.html" class="footer-link">سياسة الخصوصية</a></li>
+                                <li><a href="terms-conditions.html" class="footer-link">الشروط والأحكام</a></li>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="footer-location md:col-span-2 lg:col-span-1">
+                        <div class=" map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.793611748522!2d31.04443110567799!3d29.930583719731825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145854716a316c0f%3A0xaa429dc9eef040ae!2z2K3Yr9in2KbZgiDYo9mD2KrZiNio2LHYjCDZhdit2KfZgdi42Kkg2KfZhNis2YrYstip!5e0!3m2!1sar!2seg!4v1755519534351!5m2!1sar!2seg"
+                                width="100%" height="250" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="contact-us flex flex-wrap items-center gap-4 mt-6">
+                            <div class="email">
+                                <i class="fa-regular fa-envelope-open"></i>
+                                <a href="mailto:info@octobergardens.com"
+                                    class="text-xs md:text-sm">info@octobergardens.com</a>
+                            </div>
+                            <div class="phone">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+201001234567" class="text-xs md:text-sm">+20 100 123 4567</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-color mt-16 relative"></div>
+            <div class="container mt-8">
+                <div class="grid grid-cols-1 md:grid-cols-3  gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على فيسبوك</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link">صفحة حدائق أكتوبر على ويكيبيديا</a></li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a href="#" class="footer-link ">صفحة حدائق أكتوبر على موقع هيئة المجتمعات
+                                العمرانية</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-color  mt-6 relative"></div>
+            <div class="container my-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 px-5 md:px-0">
+                    <ul class="links ">
+                        <li>جميع الحقوق
+                            محفوظة - 2025<a href="#" class="text-primary">October Gardens Guide</a>
+                        </li>
+                    </ul>
+                    <ul class="links ">
+                        <li><a>تم التطوير بواسطة <a href="https://devolum.com/" target="_blank">ديفوليوم</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+
+        <!-- Mobile Menu -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="flex items-center justify-between">
+                    <img src="imgs/oog-logo.png" alt="October Gardens Guide" class="w-12">
+                    <button class="sidebar-close" id="sidebar-close">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m18 6-12 12" />
+                            <path d="m6 6 12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="sidebar-content">
+                <nav class="sidebar-nav">
+                    <ul class="sidebar-links">
+                        <li><a href="index.html" class="sidebar-link">الرئيسية</a></li>
+                        <li><a href="about-city.html" class="sidebar-link">عن المدينة</a></li>
+                        <li><a href="real-state.html" class="sidebar-link">العقارات</a></li>
+                        <li><a href="shops.html" class="sidebar-link">المحلات</a></li>
+                        <li><a href="services.html" class="sidebar-link">الخدمات</a></li>
+                        <li><a href="companies.html" class="sidebar-link">الشركات</a></li>
+                        <li><a href="articles.html" class="sidebar-link">المقالات</a></li>
+                        <li><a href="contact.html" class="sidebar-link">تواصل معنا</a></li>
+                    </ul>
+                </nav>
+                <div class="sidebar-actions">
+                    <div class="language-selector-mobile">
+                        <span class="language-title">اللغة</span>
+                        <div class="language-trigger-mobile" id="lang-trigger">
+                            <img src="imgs/EG-flag.png" alt="Arabic" class="flag" id="selected-flag">
+                            <span id="selected-lang">العربية</span>
+                            <i class="fas fa-chevron-down arrow" id="arrow"></i>
+                        </div>
+                        <div class="language-dropdown-mobile" id="lang-dropdown">
+                            <div class="language-option-mobile active" data-lang="ar">
+                                <img src="imgs/EG-flag.png" alt="Arabic" class="flag">
+                                <span>العربية</span>
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="language-option-mobile" data-lang="en">
+                                <img src="imgs/En-flag.png" alt="English" class="flag">
+                                <span>English</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="w-full px-5">
+                    <a href="login.html" class="sidebar-login-btn duration-300">سجل الان</a>
+                </button>
+            </div>
+        </div>
+        <!-- End Mobile Menu -->
+
+        <!-- SCRIPTS -->
+
+        <!-- Tailwind Js -->
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <!-- Swiper JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <!-- Fancybox JS -->
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+        <!-- AOS Animation -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <!-- Custom Js -->
+        <script src="js/main.js"></script>
+</body>
+
+</html>
